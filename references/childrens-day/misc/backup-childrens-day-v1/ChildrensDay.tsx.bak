@@ -1,0 +1,462 @@
+import React from "react";
+import {
+  AbsoluteFill,
+  Easing,
+  Img,
+  OffthreadVideo,
+  Sequence,
+  interpolate,
+  random,
+  spring,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from "remotion";
+import { Audio } from "@remotion/media";
+import { loadFont as loadBaloo } from "@remotion/google-fonts/Baloo2";
+import { loadFont as loadInter } from "@remotion/google-fonts/Inter";
+import { SplashEnd } from "../scenes/lookbook";
+import voData from "../../public/childrens-day/vo/lines.json";
+import { CAREERS, CAREER_SEC, LINES, T } from "./script";
+
+const { fontFamily: baloo } = loadBaloo("normal", { weights: ["600", "700", "800"], subsets: ["latin"] });
+const { fontFamily: inter } = loadInter("normal", { weights: ["500", "600", "700", "800"], subsets: ["latin"] });
+const DISPLAY = `${baloo}, 'Helvetica Neue', Arial, sans-serif`;
+const BODY = `${inter}, 'Helvetica Neue', Arial, sans-serif`;
+
+const INK = "#1B1B2F";
+const CREAM = "#FFF6E6";
+const SAFFRON = "#FFB703";
+const CORAL = "#FB5607";
+const BLUE = "#3A86FF";
+const PINK = "#FF006E";
+const GREEN = "#2A9D8F";
+const PARTY = [SAFFRON, CORAL, BLUE, PINK, GREEN, "#8338EC"];
+
+const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+const ease = Easing.bezier(0.16, 1, 0.3, 1);
+const f = (sec: number) => Math.round(sec * 30);
+const asset = (name: string) => staticFile(`childrens-day/${name}`);
+
+type VoLine = { words: { word: string; start: number; end: number }[]; durationSec: number };
+const VO = voData as Record<string, VoLine>;
+
+/** Lines start at their planned time; one that overruns pushes the next later so voices never overlap. */
+const placeLines = () => {
+  let cursor = 0;
+  return LINES.map((l) => {
+    const v = VO[l.id];
+    const start = Math.max(l.at, cursor);
+    cursor = start + v.durationSec + 0.12;
+    return { ...l, start, end: start + v.durationSec, words: v.words.map((w) => ({ ...w, start: w.start + start, end: w.end + start })) };
+  });
+};
+
+/* ---------- shared bits ---------- */
+
+/** Headline whose words bounce up one after another. */
+const PopWords: React.FC<{ text: string; size: number; color?: string; delay?: number; highlight?: string[]; hlColor?: string; align?: "left" | "center" }> = ({
+  text,
+  size,
+  color = "#fff",
+  delay = 0,
+  highlight = [],
+  hlColor = SAFFRON,
+  align = "left",
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  return (
+    <div style={{ display: "flex", flexWrap: "wrap", gap: `0 ${size * 0.24}px`, justifyContent: align === "center" ? "center" : "flex-start", fontFamily: DISPLAY, fontWeight: 800, fontSize: size, lineHeight: 1.02, letterSpacing: "-0.01em" }}>
+      {text.split(" ").map((w, i) => {
+        const s = spring({ frame: frame - delay - i * 3, fps, config: { damping: 11, stiffness: 160, mass: 0.7 } });
+        const hl = highlight.includes(w.replace(/[^\w']/g, ""));
+        return (
+          <span key={i} style={{ display: "inline-block", color: hl ? hlColor : color, translate: `0px ${(1 - s) * size * 0.7}px`, scale: 0.6 + 0.4 * s, opacity: Math.min(1, s * 1.8), textShadow: color === "#fff" ? "0 4px 24px rgba(0,0,0,0.35)" : "none" }}>
+            {w}
+          </span>
+        );
+      })}
+    </div>
+  );
+};
+
+const Pill: React.FC<{ children: React.ReactNode; bg?: string; color?: string; delay?: number; size?: number }> = ({ children, bg = SAFFRON, color = INK, delay = 0, size = 30 }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const s = spring({ frame: frame - delay, fps, config: { damping: 13, stiffness: 180 } });
+  return (
+    <div style={{ display: "inline-flex", alignItems: "center", gap: 10, padding: `${size * 0.32}px ${size * 0.8}px`, borderRadius: 999, background: bg, color, fontFamily: BODY, fontWeight: 800, fontSize: size, letterSpacing: "0.04em", textTransform: "uppercase", scale: s, opacity: Math.min(1, s * 2), transformOrigin: "0% 50%", boxShadow: "0 10px 30px rgba(0,0,0,0.18)", whiteSpace: "nowrap" }}>
+      {children}
+    </div>
+  );
+};
+
+/** Full-bleed still with a slow Ken Burns drift. */
+const KenBurns: React.FC<{ src: string; dur: number; dir?: number; focusY?: number }> = ({ src, dur, dir = 1, focusY = 40 }) => {
+  const frame = useCurrentFrame();
+  const p = interpolate(frame, [0, dur], [0, 1], clamp);
+  return (
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <Img src={src} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: `50% ${focusY}%`, scale: 1.04 + 0.1 * p, translate: `${dir * (p - 0.5) * 30}px 0px` }} />
+    </AbsoluteFill>
+  );
+};
+
+const Scrim: React.FC<{ top?: number; bottom?: number }> = ({ top = 0.55, bottom = 0.6 }) => (
+  <>
+    <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(10,10,25,${top}) 0%, rgba(10,10,25,0) 34%)` }} />
+    <AbsoluteFill style={{ background: `linear-gradient(0deg, rgba(10,10,25,${bottom}) 0%, rgba(10,10,25,0) 38%)` }} />
+  </>
+);
+
+/** Paper confetti burst from a point, deterministic per seed. */
+const Confetti: React.FC<{ seed: string; x?: number; y?: number; count?: number; delay?: number }> = ({ seed, x = 540, y = 700, count = 70, delay = 0 }) => {
+  const frame = useCurrentFrame() - delay;
+  if (frame < 0) return null;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      {Array.from({ length: count }).map((_, i) => {
+        const a = random(`${seed}a${i}`) * Math.PI * 2;
+        const v = 18 + random(`${seed}v${i}`) * 26;
+        const t = frame;
+        const px = x + Math.cos(a) * v * t * 0.9;
+        const py = y + Math.sin(a) * v * t * 0.9 - 14 * t + 0.9 * t * t;
+        const rot = random(`${seed}r${i}`) * 360 + t * (8 + random(`${seed}s${i}`) * 14);
+        const w = 14 + random(`${seed}w${i}`) * 14;
+        const op = interpolate(t, [0, 3, 50, 70], [0, 1, 1, 0], clamp);
+        return <div key={i} style={{ position: "absolute", left: px, top: py, width: w, height: w * 0.45, background: PARTY[i % PARTY.length], borderRadius: 3, rotate: `${rot}deg`, opacity: op }} />;
+      })}
+    </AbsoluteFill>
+  );
+};
+
+/** Swinging paper bunting along the top edge. */
+const Bunting: React.FC<{ y?: number }> = ({ y = 0 }) => {
+  const frame = useCurrentFrame();
+  const n = 11;
+  return (
+    <svg width={1080} height={200} style={{ position: "absolute", left: 0, top: y }}>
+      <path d={`M -20 40 Q 540 130 1100 40`} stroke="#7a5c3a" strokeWidth={3} fill="none" />
+      {Array.from({ length: n }).map((_, i) => {
+        const x = 30 + i * 102;
+        const t = x / 1080;
+        const cy = 40 + (1 - (2 * t - 1) ** 2) * 45;
+        const sw = Math.sin(frame / 9 + i) * 6;
+        return <polygon key={i} points={`${x - 34},${cy} ${x + 34},${cy} ${x},${cy + 78}`} fill={PARTY[i % PARTY.length]} transform={`rotate(${sw} ${x} ${cy})`} />;
+      })}
+    </svg>
+  );
+};
+
+/** Quick white flash: hides a hard cut. */
+const Flash: React.FC<{ at: number; color?: string }> = ({ at, color = "#fff" }) => {
+  const frame = useCurrentFrame();
+  const o = interpolate(frame, [at - 3, at, at + 6], [0, 1, 0], clamp);
+  return o > 0 ? <AbsoluteFill style={{ background: color, opacity: o }} /> : null;
+};
+
+/* ---------- scenes ---------- */
+
+/** 1. Hook: a schoolgirl daydreams, a thought bubble draws in, the camera dives into it. */
+const Hook: React.FC = () => {
+  const frame = useCurrentFrame();
+  const dur = f(T.hook.end - T.hook.start);
+  const dive = interpolate(frame, [dur - 16, dur], [0, 1], { ...clamp, easing: Easing.in(Easing.cubic) });
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      <AbsoluteFill style={{ scale: 1 + 0.05 * (frame / dur) + 2.2 * dive, transformOrigin: "78% 10%" }}>
+        <OffthreadVideo src={asset("dreamer.mp4")} trimBefore={f(3)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      </AbsoluteFill>
+      <Scrim top={0} bottom={0.75} />
+      <div style={{ position: "absolute", left: 72, top: 1060, width: 936 }}>
+        <Pill delay={4} bg={SAFFRON}>🎈 Children's Day special</Pill>
+        <div style={{ height: 26 }} />
+        <PopWords text="Every child has a big dream." size={112} delay={8} highlight={["big", "dream."]} />
+      </div>
+      <AbsoluteFill style={{ background: "#fff", opacity: interpolate(dive, [0.55, 1], [0, 1], clamp) }} />
+    </AbsoluteFill>
+  );
+};
+
+type Arrive = "pop" | "right" | "circle" | "up" | "left" | "zoom" | "diag";
+const ARRIVALS: Arrive[] = ["pop", "right", "circle", "up", "left", "zoom", "diag"];
+
+const arrive = (k: Arrive, p: number): React.CSSProperties => {
+  switch (k) {
+    case "right":
+      return { translate: `${(1 - p) * 100}% 0%` };
+    case "left":
+      return { translate: `${-(1 - p) * 100}% 0%` };
+    case "up":
+      return { translate: `0% ${(1 - p) * 100}%` };
+    case "circle":
+      return { clipPath: `circle(${p * 120}% at 50% 35%)` };
+    case "diag":
+      return { clipPath: `polygon(0 0, ${p * 200}% 0, 0 ${p * 200}%)` };
+    case "zoom":
+      return { scale: 1.4 - 0.4 * p, opacity: Math.min(1, p * 2) };
+    default:
+      return { opacity: Math.min(1, p * 2), scale: 1.08 - 0.08 * p };
+  }
+};
+
+/** One career shot: photo arrives, then a "Future ___" name tag stamps in. */
+const CareerShot: React.FC<{ i: number; dur: number }> = ({ i, dur }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const c = CAREERS[i];
+  const p = interpolate(frame, [0, 9], [0, 1], { ...clamp, easing: ease });
+  const tag = spring({ frame: frame - 5, fps, config: { damping: 10, stiffness: 190, mass: 0.6 } });
+  return (
+    <AbsoluteFill style={arrive(ARRIVALS[i], p)}>
+      <KenBurns src={asset(c.src)} dur={dur + 10} dir={i % 2 ? -1 : 1} focusY={35} />
+      <Scrim top={0.35} bottom={0.7} />
+      <AbsoluteFill style={{ background: c.color, opacity: interpolate(frame, [0, 5], [0.35, 0], clamp) }} />
+      <div style={{ position: "absolute", left: 72, top: 1150, rotate: `${-4 + (i % 2) * 2}deg`, scale: tag, transformOrigin: "0% 100%", opacity: Math.min(1, tag * 2) }}>
+        <div style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: 52, color: "#fff", lineHeight: 1, marginLeft: 8, textShadow: "0 3px 16px rgba(0,0,0,0.4)" }}>Future</div>
+        <div style={{ display: "inline-flex", alignItems: "center", gap: 18, marginTop: 6, padding: "6px 34px 2px", borderRadius: 26, background: c.color, color: "#fff", fontFamily: DISPLAY, fontWeight: 800, fontSize: 104, lineHeight: 1.1, boxShadow: "0 18px 40px rgba(0,0,0,0.3)" }}>
+          {c.role}
+          <span style={{ fontSize: 76 }}>{c.emoji}</span>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** 2. Montage: seven dream careers, one per 2.5 beats. */
+const Montage: React.FC = () => {
+  const frame = useCurrentFrame();
+  const len = CAREER_SEC * 30;
+  const cur = Math.min(CAREERS.length - 1, Math.floor(frame / len));
+  return (
+    <AbsoluteFill style={{ background: "#fff" }}>
+      {CAREERS.map((_, i) => (
+        <Sequence key={i} name={CAREERS[i].role} from={Math.round(i * len)} durationInFrames={Math.round((CAREERS.length - i) * len) + 2}>
+          <CareerShot i={i} dur={Math.round(len)} />
+        </Sequence>
+      ))}
+      <div style={{ position: "absolute", left: 72, top: 262, display: "flex", alignItems: "center", gap: 18 }}>
+        <Pill bg="#fff" color={INK} size={26}>What will they become?</Pill>
+      </div>
+      <div style={{ position: "absolute", right: 72, top: 266, fontFamily: BODY, fontWeight: 800, fontSize: 34, color: "#fff", textShadow: "0 2px 12px rgba(0,0,0,0.4)" }}>
+        {String(cur + 1).padStart(2, "0")}
+        <span style={{ opacity: 0.55 }}> / {String(CAREERS.length).padStart(2, "0")}</span>
+      </div>
+      <div style={{ position: "absolute", left: 72, top: 336, display: "flex", gap: 8 }}>
+        {CAREERS.map((c, i) => (
+          <div key={i} style={{ width: 54, height: 7, borderRadius: 4, background: "rgba(255,255,255,0.35)", overflow: "hidden" }}>
+            <div style={{ width: `${interpolate(frame, [i * len, (i + 1) * len], [0, 100], clamp)}%`, height: "100%", background: c.color }} />
+          </div>
+        ))}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const GALLERY = ["pilot.png", "doctor.png", "teacher.png", "coder.png", "soldier.png", "designer.png", "athlete.png", "nehru.png", "dreamer.png", "family.png"];
+
+/** 3. How it works: a template gallery scrolls in a phone, a tap picks "Pilot", it fills the screen. */
+const HowItWorks: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const enter = spring({ frame, fps, config: { damping: 16, stiffness: 120 } });
+  const scroll = interpolate(frame, [4, 46], [0, -330], { ...clamp, easing: Easing.inOut(Easing.cubic) });
+  const tapAt = 52;
+  const tap = interpolate(frame, [tapAt - 8, tapAt, tapAt + 6], [0, 1, 0.75], clamp);
+  const grow = interpolate(frame, [tapAt + 6, tapAt + 22], [0, 1], { ...clamp, easing: Easing.bezier(0.65, 0, 0.35, 1) });
+  const PW = 480;
+  const PH = 860;
+  const tileW = (PW - 36 - 14) / 2;
+  const tileH = tileW * 1.6;
+  // the tapped tile: index 4 in the gallery grid (row 2, col 0)
+  const tx = 18;
+  const ty = 90 + 2 * (tileH + 14) + scroll;
+  const lerp = (a: number, b: number) => a + (b - a) * grow;
+  const steps = ["Pick a dream", "Add one photo", "Done ✨"];
+  const step = frame < tapAt ? 0 : frame < tapAt + 30 ? 1 : 2;
+  return (
+    <AbsoluteFill style={{ background: `radial-gradient(ellipse 90% 60% at 50% 45%, #fff 0%, ${CREAM} 55%, #FFE2B8 100%)` }}>
+      <Bunting y={-24} />
+      <div style={{ position: "absolute", left: 0, top: 262, width: 1080 }}>
+        <PopWords text="Pick a dream." size={92} color={INK} align="center" highlight={["dream."]} hlColor={CORAL} delay={2} />
+        <PopWords text="Add one photo." size={92} color={INK} align="center" highlight={["one"]} hlColor={CORAL} delay={10} />
+      </div>
+      <div style={{ position: "absolute", left: (1080 - PW - 20) / 2, top: 500, width: PW + 20, height: PH + 20, borderRadius: 64, background: INK, padding: 10, translate: `0px ${(1 - enter) * 300}px`, rotate: `${(1 - enter) * 6}deg`, boxShadow: "0 50px 100px rgba(80,40,0,0.35)" }}>
+        <div style={{ position: "relative", width: PW, height: PH, borderRadius: 54, overflow: "hidden", background: "#fff" }}>
+          <div style={{ position: "absolute", left: 0, top: 0, width: PW, height: 80, display: "flex", alignItems: "center", paddingLeft: 26, fontFamily: DISPLAY, fontWeight: 800, fontSize: 34, color: INK, background: "#fff", zIndex: 2 }}>
+            Children's Day 🎈
+          </div>
+          {GALLERY.map((g, i) => (
+            <Img key={g} src={asset(g)} style={{ position: "absolute", left: 18 + (i % 2) * (tileW + 14), top: 90 + Math.floor(i / 2) * (tileH + 14) + scroll, width: tileW, height: tileH, objectFit: "cover", borderRadius: 20, scale: i === 4 ? 1 - 0.06 * tap : 1 }} />
+          ))}
+          {grow > 0 && (
+            <Img src={asset("soldier.png")} style={{ position: "absolute", left: lerp(tx, 0), top: lerp(ty, 0), width: lerp(tileW, PW), height: lerp(tileH, PH), objectFit: "cover", borderRadius: lerp(20, 0), zIndex: 3 }} />
+          )}
+          {grow >= 1 && <Confetti seed="phone" x={PW / 2} y={PH / 2} count={40} />}
+        </div>
+      </div>
+      {/* finger tap */}
+      <div style={{ position: "absolute", left: (1080 - PW) / 2 + tx + tileW / 2 - 40, top: 510 + ty + tileH / 2 - 40, width: 80, height: 80, borderRadius: 40, background: "rgba(255,255,255,0.55)", border: `5px solid ${CORAL}`, opacity: interpolate(frame, [tapAt - 14, tapAt - 8, tapAt + 8, tapAt + 14], [0, 1, 1, 0], clamp), scale: 1.25 - 0.3 * tap }} />
+      <div style={{ position: "absolute", left: 60, top: 1420, width: 960, display: "flex", justifyContent: "center", gap: 14 }}>
+        {steps.map((s, i) => (
+          <div key={s} style={{ padding: "12px 22px", borderRadius: 999, fontFamily: BODY, fontWeight: 800, fontSize: 28, background: i <= step ? CORAL : "rgba(27,27,47,0.08)", color: i <= step ? "#fff" : "rgba(27,27,47,0.5)", scale: i === step ? 1.06 : 1, whiteSpace: "nowrap" }}>
+            {i + 1}. {s}
+          </div>
+        ))}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** 4. Family moment: proud parents, trophy, confetti. */
+const Family: React.FC = () => {
+  const dur = f(T.family.end - T.family.start);
+  return (
+    <AbsoluteFill>
+      <KenBurns src={asset("family.png")} dur={dur} dir={-1} focusY={30} />
+      <Scrim top={0.6} bottom={0.2} />
+      <div style={{ position: "absolute", left: 72, top: 262, width: 936 }}>
+        <PopWords text="Celebrate your little champion" size={96} highlight={["champion"]} delay={2} />
+      </div>
+      <Confetti seed="family" x={540} y={-40} count={80} delay={4} />
+    </AbsoluteFill>
+  );
+};
+
+/** 5. Tribute: a little one in a Nehru jacket salutes. Happy Children's Day, 14 November. */
+const Salute: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const date = spring({ frame: frame - 18, fps, config: { damping: 12, stiffness: 150 } });
+  const dur = f(T.salute.end - T.salute.start);
+  return (
+    <AbsoluteFill style={{ background: "#6b5833" }}>
+      <AbsoluteFill style={{ scale: 0.88 + 0.03 * (frame / dur), transformOrigin: "50% 100%", translate: "0px 150px", maskImage: "radial-gradient(ellipse 60% 62% at 50% 55%, #000 70%, transparent 100%)" }}>
+        <OffthreadVideo src={asset("salute.mp4")} trimBefore={f(2.4)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      </AbsoluteFill>
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(20,18,5,0.55) 0%, rgba(20,18,5,0) 30%)" }} />
+      <div style={{ position: "absolute", left: 0, top: 262, width: 1080 }}>
+        <PopWords text="Happy" size={104} align="center" delay={3} />
+        <PopWords text="Children's Day!" size={104} align="center" highlight={["Children's"]} hlColor={SAFFRON} delay={7} />
+      </div>
+      <div style={{ position: "absolute", left: 0, top: 492, width: 1080, display: "flex", justifyContent: "center" }}>
+        <div style={{ padding: "10px 30px", borderRadius: 999, background: "#fff", color: INK, fontFamily: BODY, fontWeight: 800, fontSize: 32, letterSpacing: "0.1em", textTransform: "uppercase", scale: date, opacity: Math.min(1, date * 2), boxShadow: "0 10px 30px rgba(0,0,0,0.25)" }}>
+          🌹 14 November
+        </div>
+      </div>
+      <Confetti seed="salute" x={540} y={1950} count={60} delay={10} />
+    </AbsoluteFill>
+  );
+};
+
+/* ---------- captions ---------- */
+
+const Captions: React.FC<{ lines: ReturnType<typeof placeLines> }> = ({ lines }) => {
+  const frame = useCurrentFrame();
+  const t = frame / 30;
+  if (t >= T.end.start) return null;
+  // phrases: split each line at sentence ends and long commas
+  const phrases: { text: string; start: number; end: number }[] = [];
+  for (const l of lines) {
+    let cur: typeof l.words = [];
+    l.words.forEach((w, i) => {
+      cur.push(w);
+      const len = cur.map((x) => x.word).join(" ").length;
+      if (/[.!?]$/.test(w.word) || (/,$/.test(w.word) && len > 14) || i === l.words.length - 1) {
+        phrases.push({ text: cur.map((x) => x.word).join(" "), start: cur[0].start - 0.05, end: cur[cur.length - 1].end + 0.3 });
+        cur = [];
+      }
+    });
+  }
+  phrases.forEach((p, i) => {
+    const n = phrases[i + 1];
+    if (n && p.end > n.start) p.end = n.start;
+  });
+  const p = phrases.find((x) => t >= x.start && t < x.end);
+  // the hook and how-it-works scenes already show the line as a headline
+  if (!p || (t < T.hook.end && p.start < T.hook.end) || (t >= T.how.start && t < T.how.end) || (t >= T.family.start && t < T.salute.end)) return null;
+  const o = Math.min(interpolate(t, [p.start, p.start + 0.1], [0, 1], clamp), interpolate(t, [p.end - 0.1, p.end], [1, 0], clamp));
+  return (
+    <div style={{ position: "absolute", left: 40, top: 1452, width: 1000, display: "flex", justifyContent: "center", opacity: o }}>
+      <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: p.text.length > 36 ? 38 : 44, color: "#fff", textShadow: "0 2px 12px rgba(0,0,0,0.7)", textAlign: "center", whiteSpace: "nowrap" }}>{p.text}</div>
+    </div>
+  );
+};
+
+/** Small AI disclosure tag while generated photos are on screen. */
+const AiTag: React.FC = () => (
+  <div style={{ position: "absolute", right: 72, top: 1510, padding: "6px 14px", borderRadius: 10, background: "rgba(0,0,0,0.4)", color: "rgba(255,255,255,0.9)", fontFamily: BODY, fontWeight: 600, fontSize: 20, letterSpacing: "0.06em" }}>AI-generated images</div>
+);
+
+/* ---------- composition ---------- */
+
+export const ChildrensDay: React.FC = () => {
+  const { fps } = useVideoConfig();
+  const lines = placeLines();
+  const seq = (k: keyof typeof T, extra = 0) => ({ from: f(T[k].start), durationInFrames: f(T[k].end - T[k].start) + extra });
+  const cuts = [T.montage.start, T.how.start, T.family.start, T.salute.start, T.end.start];
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      <Sequence name="Hook" {...seq("hook")}>
+        <Hook />
+      </Sequence>
+      <Sequence name="Montage" {...seq("montage")}>
+        <Montage />
+      </Sequence>
+      <Sequence name="How it works" {...seq("how")}>
+        <HowItWorks />
+      </Sequence>
+      <Sequence name="Family" {...seq("family")}>
+        <Family />
+      </Sequence>
+      <Sequence name="Salute" {...seq("salute")}>
+        <Salute />
+      </Sequence>
+      <Sequence name="End card" {...seq("end")}>
+        <SplashEnd splash={asset("app-splash.webm")} badges={asset("store-badges.png")} text="Turn their photo into their dream" disclosure="Made with AI" accent={CORAL} />
+      </Sequence>
+
+      {cuts.slice(1).map((c, i) => (
+        <Flash key={i} at={f(c)} />
+      ))}
+      <Sequence from={f(T.montage.start)} durationInFrames={f(T.how.start - T.montage.start)} layout="none">
+        <AiTag />
+      </Sequence>
+      <Sequence from={f(T.family.start)} durationInFrames={f(T.salute.end - T.family.start)} layout="none">
+        <AiTag />
+      </Sequence>
+      <Captions lines={lines} />
+
+      {/* audio */}
+      <Audio
+        src={asset("music.wav")}
+        loop
+        volume={(fr) => {
+          const t = fr / fps;
+          const talking = Math.max(0, ...lines.map((l) => Math.min(interpolate(t, [l.start - 0.12, l.start + 0.05], [0, 1], clamp), interpolate(t, [l.end, l.end + 0.35], [1, 0], clamp))));
+          const base = interpolate(t, [0, 0.3, T.end.start - 0.6, T.end.start], [0, 1, 1, 0], clamp);
+          return 0.3 * base * (1 - 0.55 * talking);
+        }}
+      />
+      {cuts.map((c, i) => (
+        <Sequence key={`w${i}`} name="whoosh" from={Math.max(0, f(c - 0.25))} durationInFrames={f(1)}>
+          <Audio src={asset("whoosh.wav")} volume={0.35} />
+        </Sequence>
+      ))}
+      {CAREERS.map((_, i) => (
+        <Sequence key={`p${i}`} name="pop" from={f(T.montage.start + i * CAREER_SEC + 0.17)} durationInFrames={f(0.6)}>
+          <Audio src={asset("pop.wav")} volume={0.3} />
+        </Sequence>
+      ))}
+      <Sequence name="chime" from={f(T.salute.start + 0.4)} durationInFrames={f(1.5)}>
+        <Audio src={asset("chime.wav")} volume={0.35} />
+      </Sequence>
+      {lines.map((l) => (
+        <Sequence key={l.id} name={`VO ${l.id}`} from={f(l.start)} durationInFrames={Math.ceil(VO[l.id].durationSec * fps) + 2}>
+          <Audio src={asset(`vo/${l.id}.mp3`)} volume={1} />
+        </Sequence>
+      ))}
+    </AbsoluteFill>
+  );
+};

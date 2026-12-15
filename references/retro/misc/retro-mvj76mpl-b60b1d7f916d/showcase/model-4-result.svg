@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="hsl(115,80%,35%)"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#bg)"/>
+<circle cx="567" cy="130" r="6" fill="#fff" opacity="0.7"/><circle cx="186" cy="449" r="10" fill="#fff" opacity="0.7"/><circle cx="805" cy="708" r="14" fill="#fff" opacity="0.7"/><circle cx="424" cy="389" r="18" fill="#fff" opacity="0.7"/><circle cx="91" cy="1346" r="22" fill="#fff" opacity="0.7"/><circle cx="710" cy="1027" r="6" fill="#fff" opacity="0.7"/><circle cx="329" cy="284" r="10" fill="#fff" opacity="0.7"/><circle cx="948" cy="1665" r="14" fill="#fff" opacity="0.7"/><circle cx="615" cy="922" r="18" fill="#fff" opacity="0.7"/><circle cx="234" cy="603" r="22" fill="#fff" opacity="0.7"/><circle cx="410" cy="803" r="6" fill="#fff" opacity="0.7"/><circle cx="1029" cy="484" r="10" fill="#fff" opacity="0.7"/><circle cx="172" cy="1441" r="14" fill="#fff" opacity="0.7"/><circle cx="791" cy="1122" r="18" fill="#fff" opacity="0.7"/>
+<path d="M140 1920 C140 1450 380 1280 540 1280 C700 1280 940 1450 940 1920 Z" fill="#3b82f6" stroke="#fff" stroke-opacity="0.6" stroke-width="10"/>
+<ellipse cx="540" cy="900" rx="250" ry="300" fill="hsl(295,70%,55%)"/>
+<ellipse cx="540" cy="940" rx="215" ry="270" fill="hsl(35, 45%, 55%)"/>
+<circle cx="460" cy="920" r="20" fill="#222"/><circle cx="620" cy="920" r="20" fill="#222"/>
+<path d="M470 1050 Q540 1130 610 1050" stroke="#222" stroke-width="12" fill="none" stroke-linecap="round"/>
+<text x="540" y="1760" font-family="Arial" font-size="56" fill="#fff" fill-opacity="0.8" text-anchor="middle">Retro 90s</text>
+</svg>

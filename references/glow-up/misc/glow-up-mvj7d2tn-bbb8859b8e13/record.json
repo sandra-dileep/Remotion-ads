@@ -1,0 +1,140 @@
+{
+  "reelId": "glow-up-mvj7d2tn-bbb8859b8e13",
+  "template": {
+    "templateId": "glow-up",
+    "templateName": "Glow Up Template",
+    "trendName": "Glow Up",
+    "styleKeywords": [
+      "golden hour",
+      "soft glow",
+      "portrait"
+    ],
+    "category": "portrait",
+    "hashtags": [
+      "glowup",
+      "aiphoto",
+      "trending"
+    ],
+    "accentColor": "#ff3d81",
+    "usageCountToday": 1240
+  },
+  "script": {
+    "trend_name": "Glow Up",
+    "template_name": "Glow Up Template",
+    "hooks": [
+      "Tried the Glow Up trend",
+      "Bet you can't guess who",
+      "1240 people tried this today"
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "voiceover": "Tried the Glow Up trend",
+        "on_screen_text": "The Glow Up trend"
+      },
+      {
+        "id": "S2",
+        "voiceover": "Here's how to do it in one tap.",
+        "on_screen_text": "1 photo → 1 tap"
+      },
+      {
+        "id": "S3",
+        "voiceover": "Glow Up Template",
+        "on_screen_text": "Glow Up Template"
+      },
+      {
+        "id": "S4",
+        "voiceover": "No editing skills. Ready in seconds.",
+        "on_screen_text": "Ready in 30 sec"
+      },
+      {
+        "id": "S5",
+        "voiceover": "Try the Glow Up template free. Link in bio.",
+        "on_screen_text": "Link in bio"
+      }
+    ],
+    "music_mood": "upbeat",
+    "caption": "The Glow Up trend, one tap. Try it free.",
+    "hashtags": [
+      "glowup",
+      "aiphoto",
+      "trending",
+      "reels",
+      "viral",
+      "photoedit"
+    ],
+    "cta": "Link in bio"
+  },
+  "selectedHook": "Tried the Glow Up trend",
+  "musicLicenceId": "TRACK-UPBEAT",
+  "consentIds": [
+    "RELEASE-1000",
+    "RELEASE-1001",
+    "RELEASE-1002",
+    "RELEASE-1003",
+    "RELEASE-1004"
+  ],
+  "approver": "auto-approve (dev)",
+  "approvedAt": "2026-10-22T07:11:50.861Z",
+  "qa": {
+    "passed": true,
+    "results": [
+      {
+        "name": "Duration",
+        "passed": true,
+        "detail": "20.10s (need 15-30s)"
+      },
+      {
+        "name": "Resolution and frame rate",
+        "passed": true,
+        "detail": "1080x1920 @ 30.00fps h264, audio=true"
+      },
+      {
+        "name": "Audio loudness",
+        "passed": true,
+        "detail": "-13.9 LUFS, true peak -5.6 dBTP (need -14 ±1.5, peak ≤ -1)"
+      },
+      {
+        "name": "Voiceover sync",
+        "passed": true,
+        "detail": "caption timings within 100 ms of TTS timestamps"
+      },
+      {
+        "name": "Safe zone",
+        "passed": true,
+        "detail": "10 text blocks inside y 250..1570"
+      },
+      {
+        "name": "Spelling and banned words",
+        "passed": true,
+        "detail": "clean (banned-word list only; set SPELLCHECK_WORDLIST for full spelling)"
+      },
+      {
+        "name": "Brand elements",
+        "passed": true,
+        "detail": "logo, CTA and AI disclosure on end card"
+      },
+      {
+        "name": "Face quality",
+        "passed": true,
+        "skipped": true,
+        "detail": "skipped: no ANTHROPIC_API_KEY, reviewer must check faces"
+      },
+      {
+        "name": "Music licence",
+        "passed": true,
+        "detail": "TRACK-UPBEAT licensed (MOCK-LICENCE)"
+      },
+      {
+        "name": "Script schema",
+        "passed": true,
+        "detail": "JSON valid, word limits met"
+      }
+    ]
+  },
+  "files": {
+    "video": "/home/sandra/Ad reel/reel-pipeline/references/glow-up/misc/glow-up-mvj7d2tn-bbb8859b8e13/render/reel.mp4",
+    "poster": "/home/sandra/Ad reel/reel-pipeline/references/glow-up/misc/glow-up-mvj7d2tn-bbb8859b8e13/render/poster.jpg",
+    "manifest": "/home/sandra/Ad reel/reel-pipeline/references/glow-up/misc/glow-up-mvj7d2tn-bbb8859b8e13/render/manifest.json"
+  }
+}

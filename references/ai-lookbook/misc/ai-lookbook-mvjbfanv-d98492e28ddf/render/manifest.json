@@ -1,0 +1,313 @@
+{
+  "textBlocks": [
+    {
+      "scene": "S1",
+      "kind": "title",
+      "text": "One photo. Endless looks.",
+      "box": {
+        "x": 72,
+        "y": 262,
+        "w": 936,
+        "h": 268
+      },
+      "startSec": 0,
+      "endSec": 2.5
+    },
+    {
+      "scene": "S2",
+      "kind": "title",
+      "text": "Pick. Upload. Create.",
+      "box": {
+        "x": 72,
+        "y": 262,
+        "w": 936,
+        "h": 268
+      },
+      "startSec": 2.5,
+      "endSec": 7.5
+    },
+    {
+      "scene": "S3",
+      "kind": "title",
+      "text": "Viral Fashion Lookbook",
+      "box": {
+        "x": 72,
+        "y": 262,
+        "w": 936,
+        "h": 268
+      },
+      "startSec": 7.5,
+      "endSec": 11.5
+    },
+    {
+      "scene": "S4",
+      "kind": "title",
+      "text": "Ready in seconds.",
+      "box": {
+        "x": 72,
+        "y": 262,
+        "w": 936,
+        "h": 268
+      },
+      "startSec": 11.5,
+      "endSec": 15
+    },
+    {
+      "scene": "S5",
+      "kind": "cta",
+      "text": "Link in bio",
+      "box": {
+        "x": 60,
+        "y": 1180,
+        "w": 960,
+        "h": 260
+      },
+      "startSec": 15,
+      "endSec": 20
+    },
+    {
+      "scene": "S1",
+      "kind": "caption",
+      "text": "Tried the Fashion Lookbook yet",
+      "box": {
+        "x": 60,
+        "y": 1420,
+        "w": 960,
+        "h": 130
+      },
+      "startSec": 0.1,
+      "endSec": 2.38
+    },
+    {
+      "scene": "S2",
+      "kind": "caption",
+      "text": "Pick a look Add your photo Tap create",
+      "box": {
+        "x": 60,
+        "y": 1420,
+        "w": 960,
+        "h": 130
+      },
+      "startSec": 2.6,
+      "endSec": 7.208
+    },
+    {
+      "scene": "S3",
+      "kind": "caption",
+      "text": "Look after look",
+      "box": {
+        "x": 60,
+        "y": 1420,
+        "w": 960,
+        "h": 130
+      },
+      "startSec": 7.6,
+      "endSec": 9.472
+    },
+    {
+      "scene": "S4",
+      "kind": "caption",
+      "text": "No editing skills Ready in seconds",
+      "box": {
+        "x": 60,
+        "y": 1420,
+        "w": 960,
+        "h": 130
+      },
+      "startSec": 11.6,
+      "endSec": 14.888
+    },
+    {
+      "scene": "S5",
+      "kind": "disclosure",
+      "text": "Made with AI",
+      "box": {
+        "x": 60,
+        "y": 1470,
+        "w": 960,
+        "h": 90
+      },
+      "startSec": 15,
+      "endSec": 20
+    }
+  ],
+  "voiceovers": [
+    {
+      "id": "S1",
+      "startSec": 0.1,
+      "endSec": 2.38,
+      "words": [
+        {
+          "word": "Tried",
+          "start": 0.15000000000000002,
+          "end": 0.48812500000000003
+        },
+        {
+          "word": "the",
+          "start": 0.498375,
+          "end": 0.580333
+        },
+        {
+          "word": "Fashion",
+          "start": 0.590583,
+          "end": 0.969666
+        },
+        {
+          "word": "Lookbook",
+          "start": 0.979916,
+          "end": 1.3077910000000001
+        },
+        {
+          "word": "yet",
+          "start": 1.318041,
+          "end": 1.676666
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "startSec": 2.6,
+      "endSec": 7.208,
+      "words": [
+        {
+          "word": "Pick",
+          "start": 2.65,
+          "end": 2.856541
+        },
+        {
+          "word": "a",
+          "start": 2.867375,
+          "end": 2.921708
+        },
+        {
+          "word": "look",
+          "start": 2.9326250000000003,
+          "end": 3.291333
+        },
+        {
+          "word": "Add",
+          "start": 4.041291,
+          "end": 4.334749
+        },
+        {
+          "word": "your",
+          "start": 4.345666,
+          "end": 4.486957
+        },
+        {
+          "word": "photo",
+          "start": 4.497833,
+          "end": 4.932624000000001
+        },
+        {
+          "word": "Tap",
+          "start": 5.67175,
+          "end": 5.954375000000001
+        },
+        {
+          "word": "create",
+          "start": 5.9652080000000005,
+          "end": 6.454333
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "startSec": 7.6,
+      "endSec": 9.472,
+      "words": [
+        {
+          "word": "Look",
+          "start": 7.6499999999999995,
+          "end": 7.965208
+        },
+        {
+          "word": "after",
+          "start": 7.976083,
+          "end": 8.280415999999999
+        },
+        {
+          "word": "look",
+          "start": 8.291291,
+          "end": 8.617374
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "startSec": 11.6,
+      "endSec": 14.888,
+      "words": [
+        {
+          "word": "No",
+          "start": 11.65,
+          "end": 11.948916
+        },
+        {
+          "word": "editing",
+          "start": 11.957958,
+          "end": 12.293083
+        },
+        {
+          "word": "skills",
+          "start": 12.302166,
+          "end": 12.691666
+        },
+        {
+          "word": "Ready",
+          "start": 13.316666,
+          "end": 13.669916
+        },
+        {
+          "word": "in",
+          "start": 13.679,
+          "end": 13.778625
+        },
+        {
+          "word": "seconds",
+          "start": 13.787666,
+          "end": 14.258666
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "startSec": 17.5,
+      "endSec": 20.14,
+      "words": [
+        {
+          "word": "Try",
+          "start": 17.55,
+          "end": 17.81725
+        },
+        {
+          "word": "it",
+          "start": 17.825875,
+          "end": 17.920708
+        },
+        {
+          "word": "free",
+          "start": 17.929291,
+          "end": 18.222374
+        },
+        {
+          "word": "Link",
+          "start": 18.81725,
+          "end": 19.093125
+        },
+        {
+          "word": "in",
+          "start": 19.101708,
+          "end": 19.187916
+        },
+        {
+          "word": "bio",
+          "start": 19.196541,
+          "end": 19.549999
+        }
+      ]
+    }
+  ],
+  "musicTrackId": "TRACK-UPBEAT",
+  "bpm": 120
+}

@@ -1,0 +1,347 @@
+{
+  "id": "glow-up-mvj748d0-585b94a43433",
+  "status": "error",
+  "createdAt": "2026-10-22T07:04:34.644Z",
+  "updatedAt": "2026-10-22T07:05:21.740Z",
+  "timeline": {
+    "triggered": "2026-10-22T07:04:34.644Z",
+    "showcase_script_done": "2026-10-22T07:04:34.646Z",
+    "voiceover_music_done": "2026-10-22T07:04:34.692Z"
+  },
+  "template": {
+    "templateId": "glow-up",
+    "templateName": "Glow Up Template",
+    "trendName": "Glow Up",
+    "styleKeywords": [
+      "golden hour",
+      "soft glow",
+      "portrait"
+    ],
+    "category": "portrait",
+    "hashtags": [
+      "glowup",
+      "aiphoto",
+      "trending"
+    ],
+    "accentColor": "#ff3d81",
+    "usageCountToday": 1240
+  },
+  "selectedHook": 0,
+  "consentIds": [
+    "RELEASE-1000",
+    "RELEASE-1001",
+    "RELEASE-1002",
+    "RELEASE-1003",
+    "RELEASE-1004"
+  ],
+  "files": {},
+  "script": {
+    "trend_name": "Glow Up",
+    "template_name": "Glow Up Template",
+    "hooks": [
+      "Tried the Glow Up trend",
+      "Bet you can't guess who",
+      "1240 people tried this today"
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "voiceover": "Tried the Glow Up trend",
+        "on_screen_text": "The Glow Up trend"
+      },
+      {
+        "id": "S2",
+        "voiceover": "Here's how to do it in one tap.",
+        "on_screen_text": "1 photo → 1 tap"
+      },
+      {
+        "id": "S3",
+        "voiceover": "Glow Up Template",
+        "on_screen_text": "Glow Up Template"
+      },
+      {
+        "id": "S4",
+        "voiceover": "No editing skills. Ready in seconds.",
+        "on_screen_text": "Ready in 30 sec"
+      },
+      {
+        "id": "S5",
+        "voiceover": "Try the Glow Up template free. Link in bio.",
+        "on_screen_text": "Link in bio"
+      }
+    ],
+    "music_mood": "upbeat",
+    "caption": "The Glow Up trend, one tap. Try it free.",
+    "hashtags": [
+      "glowup",
+      "aiphoto",
+      "trending",
+      "reels",
+      "viral",
+      "photoedit"
+    ],
+    "cta": "Link in bio"
+  },
+  "props": {
+    "appName": "YourApp",
+    "logoSrc": "http://localhost:4300/files/brand/logo.svg",
+    "trendName": "Glow Up",
+    "templateName": "Glow Up Template",
+    "accentColor": "#ff3d81",
+    "cta": "Link in bio",
+    "disclosure": "Made with AI",
+    "script": [
+      {
+        "id": "S1",
+        "voiceover": "Tried the Glow Up trend",
+        "on_screen_text": "The Glow Up trend"
+      },
+      {
+        "id": "S2",
+        "voiceover": "Here's how to do it in one tap.",
+        "on_screen_text": "1 photo → 1 tap"
+      },
+      {
+        "id": "S3",
+        "voiceover": "Glow Up Template",
+        "on_screen_text": "Glow Up Template"
+      },
+      {
+        "id": "S4",
+        "voiceover": "No editing skills. Ready in seconds.",
+        "on_screen_text": "Ready in 30 sec"
+      },
+      {
+        "id": "S5",
+        "voiceover": "Try the Glow Up template free. Link in bio.",
+        "on_screen_text": "Link in bio"
+      }
+    ],
+    "showcase": [
+      {
+        "modelId": "model-1",
+        "original": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/showcase/model-1-original.svg",
+        "result": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/showcase/model-1-result.svg"
+      },
+      {
+        "modelId": "model-2",
+        "original": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/showcase/model-2-original.svg",
+        "result": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/showcase/model-2-result.svg"
+      },
+      {
+        "modelId": "model-3",
+        "original": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/showcase/model-3-original.svg",
+        "result": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/showcase/model-3-result.svg"
+      },
+      {
+        "modelId": "model-4",
+        "original": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/showcase/model-4-original.svg",
+        "result": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/showcase/model-4-result.svg"
+      },
+      {
+        "modelId": "model-5",
+        "original": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/showcase/model-5-original.svg",
+        "result": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/showcase/model-5-result.svg"
+      }
+    ],
+    "voiceovers": [
+      {
+        "id": "S1",
+        "src": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/audio/vo-S1.wav",
+        "durationSec": 2.1,
+        "words": [
+          {
+            "word": "Tried",
+            "start": 0,
+            "end": 0.34
+          },
+          {
+            "word": "the",
+            "start": 0.4,
+            "end": 0.74
+          },
+          {
+            "word": "Glow",
+            "start": 0.8,
+            "end": 1.1400000000000001
+          },
+          {
+            "word": "Up",
+            "start": 1.2000000000000002,
+            "end": 1.5400000000000003
+          },
+          {
+            "word": "trend",
+            "start": 1.6,
+            "end": 1.9400000000000002
+          }
+        ]
+      },
+      {
+        "id": "S2",
+        "src": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/audio/vo-S2.wav",
+        "durationSec": 3.3,
+        "words": [
+          {
+            "word": "Here's",
+            "start": 0,
+            "end": 0.34
+          },
+          {
+            "word": "how",
+            "start": 0.4,
+            "end": 0.74
+          },
+          {
+            "word": "to",
+            "start": 0.8,
+            "end": 1.1400000000000001
+          },
+          {
+            "word": "do",
+            "start": 1.2000000000000002,
+            "end": 1.5400000000000003
+          },
+          {
+            "word": "it",
+            "start": 1.6,
+            "end": 1.9400000000000002
+          },
+          {
+            "word": "in",
+            "start": 2,
+            "end": 2.34
+          },
+          {
+            "word": "one",
+            "start": 2.4000000000000004,
+            "end": 2.74
+          },
+          {
+            "word": "tap.",
+            "start": 2.8000000000000003,
+            "end": 3.14
+          }
+        ]
+      },
+      {
+        "id": "S3",
+        "src": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/audio/vo-S3.wav",
+        "durationSec": 1.300045351473923,
+        "words": [
+          {
+            "word": "Glow",
+            "start": 0,
+            "end": 0.34
+          },
+          {
+            "word": "Up",
+            "start": 0.4,
+            "end": 0.74
+          },
+          {
+            "word": "Template",
+            "start": 0.8,
+            "end": 1.1400000000000001
+          }
+        ]
+      },
+      {
+        "id": "S4",
+        "src": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/audio/vo-S4.wav",
+        "durationSec": 2.500045351473923,
+        "words": [
+          {
+            "word": "No",
+            "start": 0,
+            "end": 0.34
+          },
+          {
+            "word": "editing",
+            "start": 0.4,
+            "end": 0.74
+          },
+          {
+            "word": "skills.",
+            "start": 0.8,
+            "end": 1.1400000000000001
+          },
+          {
+            "word": "Ready",
+            "start": 1.2000000000000002,
+            "end": 1.5400000000000003
+          },
+          {
+            "word": "in",
+            "start": 1.6,
+            "end": 1.9400000000000002
+          },
+          {
+            "word": "seconds.",
+            "start": 2,
+            "end": 2.34
+          }
+        ]
+      },
+      {
+        "id": "S5",
+        "src": "http://localhost:4300/files/references/glow-up/misc/glow-up-mvj748d0-585b94a43433/audio/vo-S5.wav",
+        "durationSec": 3.7,
+        "words": [
+          {
+            "word": "Try",
+            "start": 0,
+            "end": 0.34
+          },
+          {
+            "word": "the",
+            "start": 0.4,
+            "end": 0.74
+          },
+          {
+            "word": "Glow",
+            "start": 0.8,
+            "end": 1.1400000000000001
+          },
+          {
+            "word": "Up",
+            "start": 1.2000000000000002,
+            "end": 1.5400000000000003
+          },
+          {
+            "word": "template",
+            "start": 1.6,
+            "end": 1.9400000000000002
+          },
+          {
+            "word": "free.",
+            "start": 2,
+            "end": 2.34
+          },
+          {
+            "word": "Link",
+            "start": 2.4000000000000004,
+            "end": 2.74
+          },
+          {
+            "word": "in",
+            "start": 2.8000000000000003,
+            "end": 3.14
+          },
+          {
+            "word": "bio.",
+            "start": 3.2,
+            "end": 3.54
+          }
+        ]
+      }
+    ],
+    "music": {
+      "src": "http://localhost:4300/files/music/TRACK-UPBEAT.wav",
+      "bpm": 120,
+      "trackId": "TRACK-UPBEAT"
+    }
+  },
+  "musicLicenceId": "TRACK-UPBEAT",
+  "error": "ffmpeg exit 8:  bitrate: 1307 kb/s\n  Stream #0:0[0x1](und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 980 kb/s, 30 fps, 30 tbr, 90k tbn (default)\n      Metadata:\n        handler_name    : VideoHandler\n        vendor_id       : [0][0][0][0]\n  Stream #0:1[0x2](und): Audio: aac (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 317 kb/s (default)\n      Metadata:\n        handler_name    : SoundHandler\n        vendor_id       : [0][0][0][0]\n[vost#0:0 @ 0x602af2eb6400] Automatic encoder selection failed Default encoder for format null (codec wrapped_avframe) is probably disabled. Please choose an encoder manually.\n[vost#0:0 @ 0x602af2eb6400] Error selecting an encoder\nError opening output file -.\nError opening output files: Encoder not found\n"
+}

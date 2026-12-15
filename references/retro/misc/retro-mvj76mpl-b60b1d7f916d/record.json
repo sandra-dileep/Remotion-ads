@@ -1,0 +1,137 @@
+{
+  "reelId": "retro-mvj76mpl-b60b1d7f916d",
+  "template": {
+    "templateId": "retro",
+    "templateName": "Retro 90s",
+    "trendName": "Retro Vibes",
+    "styleKeywords": [
+      "film"
+    ],
+    "category": "comedy",
+    "hashtags": [
+      "retro",
+      "90s"
+    ],
+    "accentColor": "#3b82f6"
+  },
+  "script": {
+    "trend_name": "Retro Vibes",
+    "template_name": "Retro 90s",
+    "hooks": [
+      "Tried the Retro Vibes trend",
+      "Bet you can't guess who",
+      "Everyone's doing this one"
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "voiceover": "Tried the Retro Vibes trend",
+        "on_screen_text": "The Retro Vibes trend"
+      },
+      {
+        "id": "S2",
+        "voiceover": "Here's how to do it in one tap.",
+        "on_screen_text": "1 photo → 1 tap"
+      },
+      {
+        "id": "S3",
+        "voiceover": "Retro 90s",
+        "on_screen_text": "Retro 90s"
+      },
+      {
+        "id": "S4",
+        "voiceover": "No editing skills. Ready in seconds.",
+        "on_screen_text": "Ready in 30 sec"
+      },
+      {
+        "id": "S5",
+        "voiceover": "Try the Retro Vibes template free. Link in bio.",
+        "on_screen_text": "Link in bio"
+      }
+    ],
+    "music_mood": "funny",
+    "caption": "The Retro Vibes trend, one tap. Try it free.",
+    "hashtags": [
+      "retro",
+      "90s",
+      "reels",
+      "trending",
+      "aiphoto",
+      "viral",
+      "photoedit"
+    ],
+    "cta": "Link in bio"
+  },
+  "selectedHook": "Bet you can't guess who",
+  "musicLicenceId": "TRACK-FUNNY",
+  "consentIds": [
+    "RELEASE-1000",
+    "RELEASE-1001",
+    "RELEASE-1002",
+    "RELEASE-1003",
+    "RELEASE-1004"
+  ],
+  "approver": "Sandra",
+  "approvedAt": "2026-10-22T07:07:06.665Z",
+  "qa": {
+    "passed": true,
+    "results": [
+      {
+        "name": "Duration",
+        "passed": true,
+        "detail": "20.10s (need 15-30s)"
+      },
+      {
+        "name": "Resolution and frame rate",
+        "passed": true,
+        "detail": "1080x1920 @ 30.00fps h264, audio=true"
+      },
+      {
+        "name": "Audio loudness",
+        "passed": true,
+        "detail": "-13.9 LUFS, true peak -4.8 dBTP (need -14 ±1.5, peak ≤ -1)"
+      },
+      {
+        "name": "Voiceover sync",
+        "passed": true,
+        "detail": "caption timings within 100 ms of TTS timestamps"
+      },
+      {
+        "name": "Safe zone",
+        "passed": true,
+        "detail": "10 text blocks inside y 250..1570"
+      },
+      {
+        "name": "Spelling and banned words",
+        "passed": true,
+        "detail": "clean (banned-word list only; set SPELLCHECK_WORDLIST for full spelling)"
+      },
+      {
+        "name": "Brand elements",
+        "passed": true,
+        "detail": "logo, CTA and AI disclosure on end card"
+      },
+      {
+        "name": "Face quality",
+        "passed": true,
+        "skipped": true,
+        "detail": "skipped: no ANTHROPIC_API_KEY, reviewer must check faces"
+      },
+      {
+        "name": "Music licence",
+        "passed": true,
+        "detail": "TRACK-FUNNY licensed (MOCK-LICENCE)"
+      },
+      {
+        "name": "Script schema",
+        "passed": true,
+        "detail": "JSON valid, word limits met"
+      }
+    ]
+  },
+  "files": {
+    "video": "/home/sandra/Ad reel/reel-pipeline/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/render/reel.mp4",
+    "poster": "/home/sandra/Ad reel/reel-pipeline/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/render/poster.jpg",
+    "manifest": "/home/sandra/Ad reel/reel-pipeline/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/render/manifest.json"
+  }
+}

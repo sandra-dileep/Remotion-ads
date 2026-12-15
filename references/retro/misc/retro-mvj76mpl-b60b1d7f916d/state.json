@@ -1,0 +1,423 @@
+{
+  "id": "retro-mvj76mpl-b60b1d7f916d",
+  "status": "published",
+  "createdAt": "2026-10-22T07:06:26.553Z",
+  "updatedAt": "2026-10-22T07:07:27.311Z",
+  "timeline": {
+    "triggered": "2026-10-22T07:06:26.553Z",
+    "showcase_script_done": "2026-10-22T07:06:26.558Z",
+    "voiceover_music_done": "2026-10-22T07:06:26.607Z",
+    "rendered": "2026-10-22T07:07:25.905Z",
+    "qa_done": "2026-10-22T07:07:26.645Z",
+    "approval_requested": "2026-10-22T07:06:49.104Z",
+    "approved": "2026-10-22T07:07:26.647Z",
+    "published": "2026-10-22T07:07:26.648Z"
+  },
+  "template": {
+    "templateId": "retro",
+    "templateName": "Retro 90s",
+    "trendName": "Retro Vibes",
+    "styleKeywords": [
+      "film"
+    ],
+    "category": "comedy",
+    "hashtags": [
+      "retro",
+      "90s"
+    ],
+    "accentColor": "#3b82f6"
+  },
+  "selectedHook": 1,
+  "consentIds": [
+    "RELEASE-1000",
+    "RELEASE-1001",
+    "RELEASE-1002",
+    "RELEASE-1003",
+    "RELEASE-1004"
+  ],
+  "files": {
+    "video": "/home/sandra/Ad reel/reel-pipeline/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/render/reel.mp4",
+    "poster": "/home/sandra/Ad reel/reel-pipeline/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/render/poster.jpg",
+    "manifest": "/home/sandra/Ad reel/reel-pipeline/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/render/manifest.json"
+  },
+  "script": {
+    "trend_name": "Retro Vibes",
+    "template_name": "Retro 90s",
+    "hooks": [
+      "Tried the Retro Vibes trend",
+      "Bet you can't guess who",
+      "Everyone's doing this one"
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "voiceover": "Tried the Retro Vibes trend",
+        "on_screen_text": "The Retro Vibes trend"
+      },
+      {
+        "id": "S2",
+        "voiceover": "Here's how to do it in one tap.",
+        "on_screen_text": "1 photo → 1 tap"
+      },
+      {
+        "id": "S3",
+        "voiceover": "Retro 90s",
+        "on_screen_text": "Retro 90s"
+      },
+      {
+        "id": "S4",
+        "voiceover": "No editing skills. Ready in seconds.",
+        "on_screen_text": "Ready in 30 sec"
+      },
+      {
+        "id": "S5",
+        "voiceover": "Try the Retro Vibes template free. Link in bio.",
+        "on_screen_text": "Link in bio"
+      }
+    ],
+    "music_mood": "funny",
+    "caption": "The Retro Vibes trend, one tap. Try it free.",
+    "hashtags": [
+      "retro",
+      "90s",
+      "reels",
+      "trending",
+      "aiphoto",
+      "viral",
+      "photoedit"
+    ],
+    "cta": "Link in bio"
+  },
+  "props": {
+    "appName": "YourApp",
+    "logoSrc": "http://localhost:4300/files/brand/logo.svg",
+    "trendName": "Retro Vibes",
+    "templateName": "Retro 90s",
+    "accentColor": "#3b82f6",
+    "cta": "Link in bio",
+    "disclosure": "Made with AI",
+    "script": [
+      {
+        "id": "S1",
+        "voiceover": "Bet you can't guess who",
+        "on_screen_text": "The Retro Vibes trend"
+      },
+      {
+        "id": "S2",
+        "voiceover": "Here's how to do it in one tap.",
+        "on_screen_text": "1 photo → 1 tap"
+      },
+      {
+        "id": "S3",
+        "voiceover": "Retro 90s",
+        "on_screen_text": "Retro 90s"
+      },
+      {
+        "id": "S4",
+        "voiceover": "No editing skills. Ready in seconds.",
+        "on_screen_text": "Ready in 30 sec"
+      },
+      {
+        "id": "S5",
+        "voiceover": "Try the Retro Vibes template free. Link in bio.",
+        "on_screen_text": "Link in bio"
+      }
+    ],
+    "showcase": [
+      {
+        "modelId": "model-1",
+        "original": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/showcase/model-1-original.svg",
+        "result": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/showcase/model-1-result.svg"
+      },
+      {
+        "modelId": "model-2",
+        "original": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/showcase/model-2-original.svg",
+        "result": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/showcase/model-2-result.svg"
+      },
+      {
+        "modelId": "model-3",
+        "original": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/showcase/model-3-original.svg",
+        "result": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/showcase/model-3-result.svg"
+      },
+      {
+        "modelId": "model-4",
+        "original": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/showcase/model-4-original.svg",
+        "result": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/showcase/model-4-result.svg"
+      },
+      {
+        "modelId": "model-5",
+        "original": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/showcase/model-5-original.svg",
+        "result": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/showcase/model-5-result.svg"
+      }
+    ],
+    "voiceovers": [
+      {
+        "id": "S1",
+        "src": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/audio/vo-S1.wav",
+        "durationSec": 2.1,
+        "words": [
+          {
+            "word": "Bet",
+            "start": 0,
+            "end": 0.34
+          },
+          {
+            "word": "you",
+            "start": 0.4,
+            "end": 0.74
+          },
+          {
+            "word": "can't",
+            "start": 0.8,
+            "end": 1.1400000000000001
+          },
+          {
+            "word": "guess",
+            "start": 1.2000000000000002,
+            "end": 1.5400000000000003
+          },
+          {
+            "word": "who",
+            "start": 1.6,
+            "end": 1.9400000000000002
+          }
+        ]
+      },
+      {
+        "id": "S2",
+        "src": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/audio/vo-S2.wav",
+        "durationSec": 3.3,
+        "words": [
+          {
+            "word": "Here's",
+            "start": 0,
+            "end": 0.34
+          },
+          {
+            "word": "how",
+            "start": 0.4,
+            "end": 0.74
+          },
+          {
+            "word": "to",
+            "start": 0.8,
+            "end": 1.1400000000000001
+          },
+          {
+            "word": "do",
+            "start": 1.2000000000000002,
+            "end": 1.5400000000000003
+          },
+          {
+            "word": "it",
+            "start": 1.6,
+            "end": 1.9400000000000002
+          },
+          {
+            "word": "in",
+            "start": 2,
+            "end": 2.34
+          },
+          {
+            "word": "one",
+            "start": 2.4000000000000004,
+            "end": 2.74
+          },
+          {
+            "word": "tap.",
+            "start": 2.8000000000000003,
+            "end": 3.14
+          }
+        ]
+      },
+      {
+        "id": "S3",
+        "src": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/audio/vo-S3.wav",
+        "durationSec": 0.9,
+        "words": [
+          {
+            "word": "Retro",
+            "start": 0,
+            "end": 0.34
+          },
+          {
+            "word": "90s",
+            "start": 0.4,
+            "end": 0.74
+          }
+        ]
+      },
+      {
+        "id": "S4",
+        "src": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/audio/vo-S4.wav",
+        "durationSec": 2.500045351473923,
+        "words": [
+          {
+            "word": "No",
+            "start": 0,
+            "end": 0.34
+          },
+          {
+            "word": "editing",
+            "start": 0.4,
+            "end": 0.74
+          },
+          {
+            "word": "skills.",
+            "start": 0.8,
+            "end": 1.1400000000000001
+          },
+          {
+            "word": "Ready",
+            "start": 1.2000000000000002,
+            "end": 1.5400000000000003
+          },
+          {
+            "word": "in",
+            "start": 1.6,
+            "end": 1.9400000000000002
+          },
+          {
+            "word": "seconds.",
+            "start": 2,
+            "end": 2.34
+          }
+        ]
+      },
+      {
+        "id": "S5",
+        "src": "http://localhost:4300/files/references/retro/misc/retro-mvj76mpl-b60b1d7f916d/audio/vo-S5.wav",
+        "durationSec": 3.7,
+        "words": [
+          {
+            "word": "Try",
+            "start": 0,
+            "end": 0.34
+          },
+          {
+            "word": "the",
+            "start": 0.4,
+            "end": 0.74
+          },
+          {
+            "word": "Retro",
+            "start": 0.8,
+            "end": 1.1400000000000001
+          },
+          {
+            "word": "Vibes",
+            "start": 1.2000000000000002,
+            "end": 1.5400000000000003
+          },
+          {
+            "word": "template",
+            "start": 1.6,
+            "end": 1.9400000000000002
+          },
+          {
+            "word": "free.",
+            "start": 2,
+            "end": 2.34
+          },
+          {
+            "word": "Link",
+            "start": 2.4000000000000004,
+            "end": 2.74
+          },
+          {
+            "word": "in",
+            "start": 2.8000000000000003,
+            "end": 3.14
+          },
+          {
+            "word": "bio.",
+            "start": 3.2,
+            "end": 3.54
+          }
+        ]
+      }
+    ],
+    "music": {
+      "src": "http://localhost:4300/files/music/TRACK-FUNNY.wav",
+      "bpm": 128,
+      "trackId": "TRACK-FUNNY"
+    }
+  },
+  "musicLicenceId": "TRACK-FUNNY",
+  "qa": {
+    "passed": true,
+    "results": [
+      {
+        "name": "Duration",
+        "passed": true,
+        "detail": "20.10s (need 15-30s)"
+      },
+      {
+        "name": "Resolution and frame rate",
+        "passed": true,
+        "detail": "1080x1920 @ 30.00fps h264, audio=true"
+      },
+      {
+        "name": "Audio loudness",
+        "passed": true,
+        "detail": "-13.9 LUFS, true peak -4.8 dBTP (need -14 ±1.5, peak ≤ -1)"
+      },
+      {
+        "name": "Voiceover sync",
+        "passed": true,
+        "detail": "caption timings within 100 ms of TTS timestamps"
+      },
+      {
+        "name": "Safe zone",
+        "passed": true,
+        "detail": "10 text blocks inside y 250..1570"
+      },
+      {
+        "name": "Spelling and banned words",
+        "passed": true,
+        "detail": "clean (banned-word list only; set SPELLCHECK_WORDLIST for full spelling)"
+      },
+      {
+        "name": "Brand elements",
+        "passed": true,
+        "detail": "logo, CTA and AI disclosure on end card"
+      },
+      {
+        "name": "Face quality",
+        "passed": true,
+        "skipped": true,
+        "detail": "skipped: no ANTHROPIC_API_KEY, reviewer must check faces"
+      },
+      {
+        "name": "Music licence",
+        "passed": true,
+        "detail": "TRACK-FUNNY licensed (MOCK-LICENCE)"
+      },
+      {
+        "name": "Script schema",
+        "passed": true,
+        "detail": "JSON valid, word limits met"
+      }
+    ]
+  },
+  "approval": {
+    "decidedBy": "Sandra",
+    "decidedAt": "2026-10-22T07:07:06.665Z",
+    "decision": "approved",
+    "caption": "Retro time"
+  },
+  "publish": {
+    "dryRun": true,
+    "publishedAt": "2026-10-22T07:07:26.647Z"
+  },
+  "insights": {
+    "views": 3281,
+    "reach": 2625,
+    "shares": 31,
+    "saved": 41,
+    "ig_reels_avg_watch_time": 6281,
+    "clicks": 1,
+    "installs": 1
+  },
+  "insightsPulledAt": "2026-10-22T07:07:27.311Z"
+}

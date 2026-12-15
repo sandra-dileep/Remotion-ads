@@ -1,0 +1,262 @@
+{
+  "V1": {
+    "words": [
+      {
+        "word": "Every",
+        "start": 0.054333,
+        "end": 0.448374
+      },
+      {
+        "word": "child...",
+        "start": 0.461958,
+        "end": 0.964666
+      },
+      {
+        "word": "has",
+        "start": 1.20925,
+        "end": 1.440208
+      },
+      {
+        "word": "a",
+        "start": 1.453791,
+        "end": 1.521707
+      },
+      {
+        "word": "big",
+        "start": 1.535333,
+        "end": 1.861416
+      },
+      {
+        "word": "dream.",
+        "start": 1.875,
+        "end": 2.432083
+      }
+    ],
+    "durationSec": 2.582083
+  },
+  "V2": {
+    "words": [
+      {
+        "word": "This",
+        "start": 0.052083,
+        "end": 0.325541
+      },
+      {
+        "word": "Children's",
+        "start": 0.338541,
+        "end": 0.937499
+      },
+      {
+        "word": "Day,",
+        "start": 0.950541,
+        "end": 1.315124
+      },
+      {
+        "word": "show",
+        "start": 1.523458,
+        "end": 1.796916
+      },
+      {
+        "word": "them",
+        "start": 1.809916,
+        "end": 2.057332
+      },
+      {
+        "word": "who",
+        "start": 2.070333,
+        "end": 2.187541
+      },
+      {
+        "word": "they",
+        "start": 2.200541,
+        "end": 2.330749
+      },
+      {
+        "word": "could",
+        "start": 2.34375,
+        "end": 2.539083
+      },
+      {
+        "word": "become.",
+        "start": 2.552083,
+        "end": 3.085958
+      }
+    ],
+    "durationSec": 3.235958
+  },
+  "V3": {
+    "words": [
+      {
+        "word": "Just",
+        "start": 0.0515409,
+        "end": 0.4381239
+      },
+      {
+        "word": "choose",
+        "start": 0.451041,
+        "end": 0.721666
+      },
+      {
+        "word": "a",
+        "start": 0.734541,
+        "end": 0.811874
+      },
+      {
+        "word": "template,",
+        "start": 0.82475,
+        "end": 1.546416
+      }
+    ],
+    "durationSec": 1.696416
+  },
+  "V4": {
+    "words": [
+      {
+        "word": "and",
+        "start": 0.0515409,
+        "end": 0.2706239
+      },
+      {
+        "word": "add",
+        "start": 0.2835,
+        "end": 0.489666
+      },
+      {
+        "word": "one",
+        "start": 0.502583,
+        "end": 0.773208
+      },
+      {
+        "word": "photo.",
+        "start": 0.786083,
+        "end": 1.327333
+      }
+    ],
+    "durationSec": 1.477333
+  },
+  "V5": {
+    "words": [
+      {
+        "word": "And",
+        "start": 0.052625,
+        "end": 0.276291
+      },
+      {
+        "word": "watch",
+        "start": 0.289458,
+        "end": 0.618416
+      },
+      {
+        "word": "their",
+        "start": 0.631583,
+        "end": 0.802624
+      },
+      {
+        "word": "dream...",
+        "start": 0.815791,
+        "end": 1.276332
+      },
+      {
+        "word": "come",
+        "start": 1.447375,
+        "end": 1.75
+      },
+      {
+        "word": "true.",
+        "start": 1.763166,
+        "end": 2.171041
+      }
+    ],
+    "durationSec": 2.321041
+  },
+  "V6": {
+    "words": [
+      {
+        "word": "Celebrate",
+        "start": 0.052625,
+        "end": 0.763166
+      },
+      {
+        "word": "their",
+        "start": 0.776333,
+        "end": 0.960541
+      },
+      {
+        "word": "dreams.",
+        "start": 0.973666,
+        "end": 1.578916
+      }
+    ],
+    "durationSec": 1.728916
+  },
+  "V7": {
+    "words": [
+      {
+        "word": "Happy",
+        "start": 0.051,
+        "end": 0.484666
+      },
+      {
+        "word": "Children's",
+        "start": 0.497458,
+        "end": 1.122458
+      },
+      {
+        "word": "Day!",
+        "start": 1.135208,
+        "end": 1.517874
+      }
+    ],
+    "durationSec": 1.6678739999999999
+  },
+  "V8": {
+    "words": [
+      {
+        "word": "Create",
+        "start": 0.052083,
+        "end": 0.429708
+      },
+      {
+        "word": "their",
+        "start": 0.442708,
+        "end": 0.624999
+      },
+      {
+        "word": "dreams",
+        "start": 0.638041,
+        "end": 1.067749
+      },
+      {
+        "word": "with",
+        "start": 1.08075,
+        "end": 1.263041
+      },
+      {
+        "word": "Pickle.",
+        "start": 1.276041,
+        "end": 1.744791
+      }
+    ],
+    "durationSec": 1.894791
+  },
+  "V9": {
+    "words": [
+      {
+        "word": "Try",
+        "start": 0.05,
+        "end": 0.3875
+      },
+      {
+        "word": "it",
+        "start": 0.4,
+        "end": 0.5375
+      },
+      {
+        "word": "now.",
+        "start": 0.55,
+        "end": 0.9625
+      }
+    ],
+    "durationSec": 1.1125
+  }
+}

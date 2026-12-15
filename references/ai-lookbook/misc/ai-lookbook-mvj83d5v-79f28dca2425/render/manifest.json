@@ -1,0 +1,323 @@
+{
+  "textBlocks": [
+    {
+      "scene": "S1",
+      "kind": "title",
+      "text": "The AI Lookbook trend",
+      "box": {
+        "x": 60,
+        "y": 300,
+        "w": 960,
+        "h": 260
+      },
+      "startSec": 0,
+      "endSec": 2
+    },
+    {
+      "scene": "S2",
+      "kind": "title",
+      "text": "1 photo → 1 tap",
+      "box": {
+        "x": 60,
+        "y": 300,
+        "w": 960,
+        "h": 260
+      },
+      "startSec": 2,
+      "endSec": 5
+    },
+    {
+      "scene": "S3",
+      "kind": "title",
+      "text": "AI Lookbook",
+      "box": {
+        "x": 60,
+        "y": 300,
+        "w": 960,
+        "h": 260
+      },
+      "startSec": 5,
+      "endSec": 12
+    },
+    {
+      "scene": "S4",
+      "kind": "title",
+      "text": "Ready in 30 sec",
+      "box": {
+        "x": 60,
+        "y": 300,
+        "w": 960,
+        "h": 260
+      },
+      "startSec": 12,
+      "endSec": 16
+    },
+    {
+      "scene": "S5",
+      "kind": "cta",
+      "text": "Link in bio",
+      "box": {
+        "x": 60,
+        "y": 1180,
+        "w": 960,
+        "h": 260
+      },
+      "startSec": 16,
+      "endSec": 20
+    },
+    {
+      "scene": "S1",
+      "kind": "caption",
+      "text": "Tried the AI Lookbook trend",
+      "box": {
+        "x": 60,
+        "y": 1180,
+        "w": 960,
+        "h": 300
+      },
+      "startSec": 0.1,
+      "endSec": 2.164
+    },
+    {
+      "scene": "S2",
+      "kind": "caption",
+      "text": "Here's how to do it in one tap.",
+      "box": {
+        "x": 60,
+        "y": 1180,
+        "w": 960,
+        "h": 300
+      },
+      "startSec": 2.2640000000000002,
+      "endSec": 5.564
+    },
+    {
+      "scene": "S3",
+      "kind": "caption",
+      "text": "AI Lookbook",
+      "box": {
+        "x": 60,
+        "y": 1180,
+        "w": 960,
+        "h": 300
+      },
+      "startSec": 5.664,
+      "endSec": 7.536
+    },
+    {
+      "scene": "S4",
+      "kind": "caption",
+      "text": "No editing skills Ready in seconds",
+      "box": {
+        "x": 60,
+        "y": 1180,
+        "w": 960,
+        "h": 300
+      },
+      "startSec": 12.1,
+      "endSec": 15.892
+    },
+    {
+      "scene": "S5",
+      "kind": "disclosure",
+      "text": "Made with AI",
+      "box": {
+        "x": 60,
+        "y": 1470,
+        "w": 960,
+        "h": 90
+      },
+      "startSec": 16,
+      "endSec": 20
+    }
+  ],
+  "voiceovers": [
+    {
+      "id": "S1",
+      "startSec": 0.1,
+      "endSec": 2.164,
+      "words": [
+        {
+          "word": "Tried",
+          "start": 0.15000000000000002,
+          "end": 0.460333
+        },
+        {
+          "word": "the",
+          "start": 0.468958,
+          "end": 0.598249
+        },
+        {
+          "word": "AI",
+          "start": 0.606916,
+          "end": 0.925874
+        },
+        {
+          "word": "Lookbook",
+          "start": 0.9345,
+          "end": 1.210375
+        },
+        {
+          "word": "trend",
+          "start": 1.218958,
+          "end": 1.5637910000000002
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "startSec": 2.2640000000000002,
+      "endSec": 5.564,
+      "words": [
+        {
+          "word": "Here's",
+          "start": 2.2640000000000002,
+          "end": 2.604
+        },
+        {
+          "word": "how",
+          "start": 2.664,
+          "end": 3.0040000000000004
+        },
+        {
+          "word": "to",
+          "start": 3.064,
+          "end": 3.4040000000000004
+        },
+        {
+          "word": "do",
+          "start": 3.4640000000000004,
+          "end": 3.8040000000000003
+        },
+        {
+          "word": "it",
+          "start": 3.8640000000000003,
+          "end": 4.204000000000001
+        },
+        {
+          "word": "in",
+          "start": 4.264,
+          "end": 4.604
+        },
+        {
+          "word": "one",
+          "start": 4.664000000000001,
+          "end": 5.0040000000000004
+        },
+        {
+          "word": "tap.",
+          "start": 5.064,
+          "end": 5.404
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "startSec": 5.664,
+      "endSec": 7.536,
+      "words": [
+        {
+          "word": "AI",
+          "start": 5.7139999999999995,
+          "end": 6.203125
+        },
+        {
+          "word": "Lookbook",
+          "start": 6.2139999999999995,
+          "end": 6.746625
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "startSec": 12.1,
+      "endSec": 15.892,
+      "words": [
+        {
+          "word": "No",
+          "start": 12.15,
+          "end": 12.49375
+        },
+        {
+          "word": "editing",
+          "start": 12.504166,
+          "end": 12.889581999999999
+        },
+        {
+          "word": "skills",
+          "start": 12.9,
+          "end": 13.347916
+        },
+        {
+          "word": "Ready",
+          "start": 14.066666,
+          "end": 14.472916
+        },
+        {
+          "word": "in",
+          "start": 14.483333,
+          "end": 14.597916
+        },
+        {
+          "word": "seconds",
+          "start": 14.608333,
+          "end": 15.149999
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "startSec": 16.1,
+      "endSec": 19.8,
+      "words": [
+        {
+          "word": "Try",
+          "start": 16.1,
+          "end": 16.44
+        },
+        {
+          "word": "the",
+          "start": 16.5,
+          "end": 16.84
+        },
+        {
+          "word": "AI",
+          "start": 16.900000000000002,
+          "end": 17.240000000000002
+        },
+        {
+          "word": "Lookbook",
+          "start": 17.3,
+          "end": 17.64
+        },
+        {
+          "word": "template",
+          "start": 17.700000000000003,
+          "end": 18.040000000000003
+        },
+        {
+          "word": "free.",
+          "start": 18.1,
+          "end": 18.44
+        },
+        {
+          "word": "Link",
+          "start": 18.5,
+          "end": 18.840000000000003
+        },
+        {
+          "word": "in",
+          "start": 18.900000000000002,
+          "end": 19.240000000000002
+        },
+        {
+          "word": "bio.",
+          "start": 19.3,
+          "end": 19.64
+        }
+      ]
+    }
+  ],
+  "musicTrackId": "TRACK-UPBEAT",
+  "bpm": 120
+}

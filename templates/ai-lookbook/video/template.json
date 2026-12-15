@@ -1,0 +1,37 @@
+{
+  "templateId": "ai-lookbook",
+  "templateName": "Viral Fashion Lookbook",
+  "trendName": "Fashion Lookbook",
+  "styleKeywords": [
+    "viral fashion",
+    "lookbook",
+    "suit",
+    "multiple poses",
+    "studio"
+  ],
+  "category": "fashion",
+  "hashtags": [
+    "fashionlookbook",
+    "aiphoto",
+    "ootd",
+    "viralfashion"
+  ],
+  "accentColor": "#FE151E",
+  "musicBpm": 120,
+  "recordingSegments": [
+    {
+      "startSec": 6.9,
+      "rate": 1,
+      "seconds": 3.0
+    },
+    {
+      "startSec": 11.3,
+      "rate": 1.1,
+      "seconds": 4.0
+    }
+  ],
+  "voice": "en-IN-NeerjaNeural",
+  "voiceRate": "+10%",
+  "musicMood": "upbeat",
+  "soundEffects": false
+}

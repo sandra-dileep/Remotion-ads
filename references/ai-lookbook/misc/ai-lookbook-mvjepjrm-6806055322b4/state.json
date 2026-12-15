@@ -1,0 +1,574 @@
+{
+  "id": "ai-lookbook-mvjepjrm-6806055322b4",
+  "status": "qa_failed",
+  "createdAt": "2026-10-22T10:37:06.514Z",
+  "updatedAt": "2026-10-22T10:38:07.974Z",
+  "timeline": {
+    "triggered": "2026-10-22T10:37:06.514Z",
+    "showcase_script_done": "2026-10-22T10:37:07.240Z",
+    "voiceover_music_done": "2026-10-22T10:37:15.203Z",
+    "rendered": "2026-10-22T10:38:07.174Z",
+    "qa_done": "2026-10-22T10:38:07.973Z"
+  },
+  "template": {
+    "templateId": "ai-lookbook",
+    "templateName": "Viral Fashion Lookbook",
+    "trendName": "Fashion Lookbook",
+    "styleKeywords": [
+      "viral fashion",
+      "lookbook",
+      "suit",
+      "multiple poses",
+      "studio"
+    ],
+    "category": "fashion",
+    "hashtags": [
+      "fashionlookbook",
+      "aiphoto",
+      "ootd",
+      "viralfashion"
+    ],
+    "accentColor": "#FE151E",
+    "musicBpm": 120,
+    "musicMood": "upbeat",
+    "voice": "en-IN-NeerjaNeural",
+    "voiceRate": "+8%",
+    "recordingSegments": [
+      {
+        "startSec": 9,
+        "rate": 1,
+        "seconds": 1.2
+      },
+      {
+        "startSec": 11.3,
+        "rate": 1.1,
+        "seconds": 3.8
+      }
+    ]
+  },
+  "selectedHook": 0,
+  "consentIds": [
+    "TEMPLATE-ASSET:pose1.png",
+    "TEMPLATE-ASSET:pose2.png",
+    "TEMPLATE-ASSET:pose3.png",
+    "TEMPLATE-ASSET:pose4.png",
+    "TEMPLATE-ASSET:pose5.png",
+    "TEMPLATE-ASSET:pose6.png",
+    "TEMPLATE-ASSET:pose 7.png"
+  ],
+  "files": {
+    "video": "/home/sandra/Ad reel/reel-pipeline/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/render/reel.mp4",
+    "poster": "/home/sandra/Ad reel/reel-pipeline/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/render/poster.jpg",
+    "manifest": "/home/sandra/Ad reel/reel-pipeline/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/render/manifest.json"
+  },
+  "script": {
+    "trend_name": "Fashion Lookbook",
+    "template_name": "Viral Fashion Lookbook",
+    "hooks": [
+      "One photo. Endless possibilities!",
+      "Tried the Fashion Lookbook yet?",
+      "Everyone's doing this one"
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "voiceover": "One photo. Endless possibilities!",
+        "on_screen_text": "One photo. Endless looks."
+      },
+      {
+        "id": "S2",
+        "voiceover": "Pick your template, upload your photo, and let AI do the magic.",
+        "on_screen_text": "Pick. Upload. Create."
+      },
+      {
+        "id": "S3",
+        "voiceover": "Stunning looks. Effortless style.",
+        "on_screen_text": "Viral Fashion Lookbook"
+      },
+      {
+        "id": "S4",
+        "voiceover": "The viral Fashion Lookbook trend is now on Pickle!",
+        "on_screen_text": "Now on Pickle."
+      },
+      {
+        "id": "S5",
+        "voiceover": "Your photo. Your style. Try it now on Pickle!",
+        "on_screen_text": "Download Pickle"
+      }
+    ],
+    "music_mood": "upbeat",
+    "caption": "Fashion Lookbook: one photo, one tap. Try it now in the app.",
+    "hashtags": [
+      "fashionlookbook",
+      "aiphoto",
+      "ootd",
+      "viralfashion",
+      "reels",
+      "trending",
+      "viral",
+      "photoedit"
+    ],
+    "cta": "Download Pickle"
+  },
+  "props": {
+    "appName": "Pickle",
+    "logoSrc": "http://localhost:4300/files/brand/app-logo.png",
+    "trendName": "Fashion Lookbook",
+    "templateName": "Viral Fashion Lookbook",
+    "accentColor": "#FE151E",
+    "cta": "Download Pickle",
+    "disclosure": "",
+    "script": [
+      {
+        "id": "S1",
+        "voiceover": "One photo. Endless possibilities!",
+        "on_screen_text": "One photo. Endless looks."
+      },
+      {
+        "id": "S2",
+        "voiceover": "Pick your template, upload your photo, and let AI do the magic.",
+        "on_screen_text": "Pick. Upload. Create."
+      },
+      {
+        "id": "S3",
+        "voiceover": "Stunning looks. Effortless style.",
+        "on_screen_text": "Viral Fashion Lookbook"
+      },
+      {
+        "id": "S4",
+        "voiceover": "The viral Fashion Lookbook trend is now on Pickle!",
+        "on_screen_text": "Now on Pickle."
+      },
+      {
+        "id": "S5",
+        "voiceover": "Your photo. Your style. Try it now on Pickle!",
+        "on_screen_text": "Download Pickle"
+      }
+    ],
+    "showcase": [
+      {
+        "modelId": "pose-1",
+        "result": "http://localhost:4300/files/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/showcase/pose-1.png"
+      },
+      {
+        "modelId": "pose-2",
+        "result": "http://localhost:4300/files/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/showcase/pose-2.png"
+      },
+      {
+        "modelId": "pose-3",
+        "result": "http://localhost:4300/files/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/showcase/pose-3.png"
+      },
+      {
+        "modelId": "pose-4",
+        "result": "http://localhost:4300/files/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/showcase/pose-4.png"
+      },
+      {
+        "modelId": "pose-5",
+        "result": "http://localhost:4300/files/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/showcase/pose-5.png"
+      },
+      {
+        "modelId": "pose-6",
+        "result": "http://localhost:4300/files/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/showcase/pose-6.png"
+      },
+      {
+        "modelId": "pose-7",
+        "result": "http://localhost:4300/files/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/showcase/pose-7.png"
+      }
+    ],
+    "voiceovers": [
+      {
+        "id": "S1",
+        "src": "http://localhost:4300/files/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/audio/vo-S1.mp3",
+        "durationSec": 2.928,
+        "words": [
+          {
+            "word": "One",
+            "start": 0.05,
+            "end": 0.308625
+          },
+          {
+            "word": "photo.",
+            "start": 0.31725,
+            "end": 0.662083
+          },
+          {
+            "word": "Endless",
+            "start": 1.248291,
+            "end": 1.662082
+          },
+          {
+            "word": "possibilities!",
+            "start": 1.670708,
+            "end": 2.308624
+          }
+        ]
+      },
+      {
+        "id": "S2",
+        "src": "http://localhost:4300/files/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/audio/vo-S2.mp3",
+        "durationSec": 4.776,
+        "words": [
+          {
+            "word": "Pick",
+            "start": 0.05,
+            "end": 0.279375
+          },
+          {
+            "word": "your",
+            "start": 0.290833,
+            "end": 0.439916
+          },
+          {
+            "word": "template,",
+            "start": 0.451375,
+            "end": 1.013291
+          },
+          {
+            "word": "upload",
+            "start": 1.150916,
+            "end": 1.609624
+          },
+          {
+            "word": "your",
+            "start": 1.621083,
+            "end": 1.770166
+          },
+          {
+            "word": "photo,",
+            "start": 1.781666,
+            "end": 2.286249
+          },
+          {
+            "word": "and",
+            "start": 2.389458,
+            "end": 2.630291
+          },
+          {
+            "word": "let",
+            "start": 2.64175,
+            "end": 2.894041
+          },
+          {
+            "word": "AI",
+            "start": 2.9055,
+            "end": 3.215125
+          },
+          {
+            "word": "do",
+            "start": 3.226625,
+            "end": 3.36425
+          },
+          {
+            "word": "the",
+            "start": 3.375708,
+            "end": 3.467458
+          },
+          {
+            "word": "magic.",
+            "start": 3.478916,
+            "end": 3.960582
+          }
+        ]
+      },
+      {
+        "id": "S3",
+        "src": "http://localhost:4300/files/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/audio/vo-S3.mp3",
+        "durationSec": 3.744,
+        "words": [
+          {
+            "word": "Stunning",
+            "start": 0.05,
+            "end": 0.582416
+          },
+          {
+            "word": "looks.",
+            "start": 0.594,
+            "end": 0.999083
+          },
+          {
+            "word": "Effortless",
+            "start": 1.797666,
+            "end": 2.457374
+          },
+          {
+            "word": "style.",
+            "start": 2.469,
+            "end": 2.943541
+          }
+        ]
+      },
+      {
+        "id": "S4",
+        "src": "http://localhost:4300/files/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/audio/vo-S4.mp3",
+        "durationSec": 3.288,
+        "words": [
+          {
+            "word": "The",
+            "start": 0.05,
+            "end": 0.216666
+          },
+          {
+            "word": "viral",
+            "start": 0.227083,
+            "end": 0.529166
+          },
+          {
+            "word": "Fashion",
+            "start": 0.539583,
+            "end": 0.935416
+          },
+          {
+            "word": "Lookbook",
+            "start": 0.945833,
+            "end": 1.299999
+          },
+          {
+            "word": "trend",
+            "start": 1.310416,
+            "end": 1.633332
+          },
+          {
+            "word": "is",
+            "start": 1.64375,
+            "end": 1.779166
+          },
+          {
+            "word": "now",
+            "start": 1.789583,
+            "end": 2.029166
+          },
+          {
+            "word": "on",
+            "start": 2.039583,
+            "end": 2.195833
+          },
+          {
+            "word": "Pickle!",
+            "start": 2.20625,
+            "end": 2.560416
+          }
+        ]
+      },
+      {
+        "id": "S5",
+        "src": "http://localhost:4300/files/references/ai-lookbook/misc/ai-lookbook-mvjepjrm-6806055322b4/audio/vo-S5.mp3",
+        "durationSec": 4.056,
+        "words": [
+          {
+            "word": "Your",
+            "start": 0.05,
+            "end": 0.256916
+          },
+          {
+            "word": "photo.",
+            "start": 0.2655,
+            "end": 0.644791
+          },
+          {
+            "word": "Your",
+            "start": 1.231041,
+            "end": 1.446541
+          },
+          {
+            "word": "style.",
+            "start": 1.455166,
+            "end": 1.825874
+          },
+          {
+            "word": "Try",
+            "start": 2.420708,
+            "end": 2.679333
+          },
+          {
+            "word": "it",
+            "start": 2.687916,
+            "end": 2.799999
+          },
+          {
+            "word": "now",
+            "start": 2.808625,
+            "end": 2.998291
+          },
+          {
+            "word": "on",
+            "start": 3.006916,
+            "end": 3.136207
+          },
+          {
+            "word": "Pickle!",
+            "start": 3.144833,
+            "end": 3.463791
+          }
+        ]
+      }
+    ],
+    "music": {
+      "src": "http://localhost:4300/files/music/TRACK-UPBEAT.wav",
+      "bpm": 118,
+      "trackId": "TRACK-UPBEAT"
+    },
+    "recording": {
+      "src": "http://localhost:4300/files/brand/app-recording.mp4",
+      "segments": [
+        {
+          "startSec": 9,
+          "rate": 1,
+          "seconds": 1.2
+        },
+        {
+          "startSec": 11.3,
+          "rate": 1.1,
+          "seconds": 3.8
+        }
+      ]
+    },
+    "sfx": [
+      {
+        "src": "http://localhost:4300/files/sfx/whoosh.wav",
+        "atSec": 2.2199999999999998,
+        "volume": 0.45
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/whoosh.wav",
+        "atSec": 7.22,
+        "volume": 0.45
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/whoosh.wav",
+        "atSec": 11.22,
+        "volume": 0.45
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/whoosh.wav",
+        "atSec": 14.72,
+        "volume": 0.45
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/whoosh.wav",
+        "atSec": 0.5133333333333333,
+        "volume": 0.28
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/whoosh.wav",
+        "atSec": 1.1466666666666665,
+        "volume": 0.28
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/whoosh.wav",
+        "atSec": 1.7799999999999998,
+        "volume": 0.28
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/pop.wav",
+        "atSec": 0.12,
+        "volume": 0.3
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/pop.wav",
+        "atSec": 2.7,
+        "volume": 0.3
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/pop.wav",
+        "atSec": 7.7,
+        "volume": 0.3
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/pop.wav",
+        "atSec": 11.7,
+        "volume": 0.3
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/hit.wav",
+        "atSec": 8.64406779661017,
+        "volume": 0.5
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/whoosh.wav",
+        "atSec": 8.52406779661017,
+        "volume": 0.25
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/hit.wav",
+        "atSec": 9.661016949152541,
+        "volume": 0.5
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/whoosh.wav",
+        "atSec": 9.541016949152542,
+        "volume": 0.25
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/hit.wav",
+        "atSec": 10.677966101694915,
+        "volume": 0.5
+      },
+      {
+        "src": "http://localhost:4300/files/sfx/whoosh.wav",
+        "atSec": 10.557966101694916,
+        "volume": 0.25
+      }
+    ],
+    "storeBadges": "http://localhost:4300/files/brand/store-badges.png",
+    "splash": {
+      "src": "http://localhost:4300/files/brand/app-splash.webm"
+    }
+  },
+  "musicLicenceId": "TRACK-UPBEAT",
+  "qa": {
+    "passed": false,
+    "results": [
+      {
+        "name": "Duration",
+        "passed": true,
+        "detail": "20.10s (need 15-30s)"
+      },
+      {
+        "name": "Resolution and frame rate",
+        "passed": true,
+        "detail": "1080x1920 @ 30.00fps h264, audio=true"
+      },
+      {
+        "name": "Audio loudness",
+        "passed": true,
+        "detail": "-14.3 LUFS, true peak -1.4 dBTP (need -14 ±1.5, peak ≤ -1)"
+      },
+      {
+        "name": "Voiceover sync",
+        "passed": false,
+        "detail": "S5: voiceover runs past the 20s reel"
+      },
+      {
+        "name": "Safe zone",
+        "passed": true,
+        "detail": "9 text blocks inside y 250..1570"
+      },
+      {
+        "name": "Spelling and banned words",
+        "passed": true,
+        "detail": "clean (banned-word list only; set SPELLCHECK_WORDLIST for full spelling)"
+      },
+      {
+        "name": "Brand elements",
+        "passed": true,
+        "detail": "logo and CTA on end card"
+      },
+      {
+        "name": "Face quality",
+        "passed": true,
+        "skipped": true,
+        "detail": "skipped: no ANTHROPIC_API_KEY, reviewer must check faces"
+      },
+      {
+        "name": "Music licence",
+        "passed": true,
+        "detail": "TRACK-UPBEAT licensed (MOCK-LICENCE)"
+      },
+      {
+        "name": "Script schema",
+        "passed": true,
+        "detail": "JSON valid, word limits met"
+      }
+    ]
+  }
+}

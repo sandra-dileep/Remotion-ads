@@ -1,0 +1,395 @@
+{
+  "textBlocks": [
+    {
+      "scene": "S1",
+      "kind": "title",
+      "text": "One photo. Endless looks.",
+      "box": {
+        "x": 72,
+        "y": 262,
+        "w": 936,
+        "h": 268
+      },
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "scene": "S2",
+      "kind": "title",
+      "text": "Pick. Upload. Create.",
+      "box": {
+        "x": 72,
+        "y": 262,
+        "w": 936,
+        "h": 268
+      },
+      "startSec": 3,
+      "endSec": 10
+    },
+    {
+      "scene": "S3",
+      "kind": "title",
+      "text": "Viral Fashion Lookbook",
+      "box": {
+        "x": 72,
+        "y": 262,
+        "w": 936,
+        "h": 268
+      },
+      "startSec": 10,
+      "endSec": 14
+    },
+    {
+      "scene": "S4",
+      "kind": "title",
+      "text": "Ready in seconds.",
+      "box": {
+        "x": 72,
+        "y": 262,
+        "w": 936,
+        "h": 268
+      },
+      "startSec": 14,
+      "endSec": 17
+    },
+    {
+      "scene": "S5",
+      "kind": "cta",
+      "text": "Download Pickle",
+      "box": {
+        "x": 60,
+        "y": 1180,
+        "w": 960,
+        "h": 260
+      },
+      "startSec": 17,
+      "endSec": 20
+    },
+    {
+      "scene": "S1",
+      "kind": "caption",
+      "text": "One photo. Endless possibilities!",
+      "box": {
+        "x": 40,
+        "y": 1468,
+        "w": 1000,
+        "h": 100
+      },
+      "startSec": 0.1,
+      "endSec": 2.9045810000000003
+    },
+    {
+      "scene": "S2",
+      "kind": "caption",
+      "text": "The viral AI Lookbook trend is now on Pickle! Pick your template, upload your photo, and let AI do the magic.",
+      "box": {
+        "x": 40,
+        "y": 1468,
+        "w": 1000,
+        "h": 100
+      },
+      "startSec": 3.1,
+      "endSec": 9.960582
+    },
+    {
+      "scene": "S3",
+      "kind": "caption",
+      "text": "Discover stunning looks and effortless style.",
+      "box": {
+        "x": 40,
+        "y": 1468,
+        "w": 1000,
+        "h": 100
+      },
+      "startSec": 10.1,
+      "endSec": 12.814291
+    },
+    {
+      "scene": "S4",
+      "kind": "caption",
+      "text": "Create as many times as you like!",
+      "box": {
+        "x": 40,
+        "y": 1468,
+        "w": 1000,
+        "h": 100
+      },
+      "startSec": 13.1,
+      "endSec": 15.695208
+    }
+  ],
+  "voiceovers": [
+    {
+      "id": "S1",
+      "startSec": 0.1,
+      "endSec": 2.9045810000000003,
+      "words": [
+        {
+          "word": "One",
+          "start": 0.15000000000000002,
+          "end": 0.490916
+        },
+        {
+          "word": "photo.",
+          "start": 0.502291,
+          "end": 0.956832
+        },
+        {
+          "word": "Endless",
+          "start": 1.3068320000000002,
+          "end": 1.8522900000000002
+        },
+        {
+          "word": "possibilities!",
+          "start": 1.8636650000000001,
+          "end": 2.704581
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "startSec": 3.1,
+      "endSec": 9.960582,
+      "words": [
+        {
+          "word": "The",
+          "start": 3.15,
+          "end": 3.3512910000000002
+        },
+        {
+          "word": "viral",
+          "start": 3.361875,
+          "end": 3.806791
+        },
+        {
+          "word": "AI",
+          "start": 3.817375,
+          "end": 4.124583
+        },
+        {
+          "word": "Lookbook",
+          "start": 4.135166,
+          "end": 4.505916
+        },
+        {
+          "word": "trend",
+          "start": 4.516541,
+          "end": 4.844916
+        },
+        {
+          "word": "is",
+          "start": 4.8555,
+          "end": 4.993208
+        },
+        {
+          "word": "now",
+          "start": 5.003833,
+          "end": 5.247458
+        },
+        {
+          "word": "on",
+          "start": 5.258041,
+          "end": 5.416957
+        },
+        {
+          "word": "Pickle!",
+          "start": 5.427541,
+          "end": 5.798291000000001
+        },
+        {
+          "word": "Pick",
+          "start": 6.148291,
+          "end": 6.360166
+        },
+        {
+          "word": "your",
+          "start": 6.370749,
+          "end": 6.508457
+        },
+        {
+          "word": "template,",
+          "start": 6.5190410000000005,
+          "end": 7.038124000000001
+        },
+        {
+          "word": "upload",
+          "start": 7.165249000000001,
+          "end": 7.588957000000001
+        },
+        {
+          "word": "your",
+          "start": 7.599582,
+          "end": 7.73729
+        },
+        {
+          "word": "photo,",
+          "start": 7.747874000000001,
+          "end": 8.213957
+        },
+        {
+          "word": "and",
+          "start": 8.309291,
+          "end": 8.531749
+        },
+        {
+          "word": "let",
+          "start": 8.542374,
+          "end": 8.775415
+        },
+        {
+          "word": "AI",
+          "start": 8.785999,
+          "end": 9.071999
+        },
+        {
+          "word": "do",
+          "start": 9.082624000000001,
+          "end": 9.209749
+        },
+        {
+          "word": "the",
+          "start": 9.220332,
+          "end": 9.305082
+        },
+        {
+          "word": "magic.",
+          "start": 9.315666,
+          "end": 9.760582000000001
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "startSec": 10.1,
+      "endSec": 12.814291,
+      "words": [
+        {
+          "word": "Discover",
+          "start": 10.15,
+          "end": 10.709541
+        },
+        {
+          "word": "stunning",
+          "start": 10.721416,
+          "end": 11.138081999999999
+        },
+        {
+          "word": "looks",
+          "start": 11.15,
+          "end": 11.423791
+        },
+        {
+          "word": "and",
+          "start": 11.435708,
+          "end": 11.578583
+        },
+        {
+          "word": "effortless",
+          "start": 11.590458,
+          "end": 12.126166
+        },
+        {
+          "word": "style.",
+          "start": 12.138083,
+          "end": 12.614291
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "startSec": 13.1,
+      "endSec": 15.695208,
+      "words": [
+        {
+          "word": "Create",
+          "start": 13.15,
+          "end": 13.65
+        },
+        {
+          "word": "as",
+          "start": 13.661916,
+          "end": 13.899999
+        },
+        {
+          "word": "many",
+          "start": 13.911916,
+          "end": 14.209541
+        },
+        {
+          "word": "times",
+          "start": 14.221416,
+          "end": 14.673791
+        },
+        {
+          "word": "as",
+          "start": 14.685708,
+          "end": 14.911916
+        },
+        {
+          "word": "you",
+          "start": 14.923791,
+          "end": 15.042831999999999
+        },
+        {
+          "word": "like!",
+          "start": 15.05475,
+          "end": 15.495208
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "startSec": 16.5,
+      "endSec": 20.654164,
+      "words": [
+        {
+          "word": "Your",
+          "start": 16.55,
+          "end": 16.8
+        },
+        {
+          "word": "photo.",
+          "start": 16.810416,
+          "end": 17.268749
+        },
+        {
+          "word": "Your",
+          "start": 17.618749,
+          "end": 17.879165
+        },
+        {
+          "word": "style.",
+          "start": 17.889582,
+          "end": 18.337498
+        },
+        {
+          "word": "Your",
+          "start": 18.687497999999998,
+          "end": 18.927081
+        },
+        {
+          "word": "Pickle.",
+          "start": 18.937497999999998,
+          "end": 19.333331
+        },
+        {
+          "word": "Try",
+          "start": 19.683331,
+          "end": 19.985414
+        },
+        {
+          "word": "it",
+          "start": 19.995831,
+          "end": 20.131247000000002
+        },
+        {
+          "word": "now!",
+          "start": 20.141664,
+          "end": 20.454164
+        }
+      ]
+    }
+  ],
+  "musicTrackId": "TRACK-DREAMY",
+  "bpm": 92
+}

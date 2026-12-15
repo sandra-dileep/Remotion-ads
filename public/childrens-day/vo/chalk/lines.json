@@ -1,0 +1,232 @@
+{
+  "C1": {
+    "words": [
+      {
+        "word": "Every",
+        "start": 0.054333,
+        "end": 0.448374
+      },
+      {
+        "word": "child",
+        "start": 0.461958,
+        "end": 0.828791
+      },
+      {
+        "word": "carries",
+        "start": 0.842375,
+        "end": 1.3315
+      },
+      {
+        "word": "a",
+        "start": 1.345125,
+        "end": 1.426666
+      },
+      {
+        "word": "chalkboard",
+        "start": 1.440208,
+        "end": 2.078791
+      },
+      {
+        "word": "full",
+        "start": 2.092375,
+        "end": 2.296166
+      },
+      {
+        "word": "of",
+        "start": 2.309791,
+        "end": 2.486416
+      },
+      {
+        "word": "dreams.",
+        "start": 2.5,
+        "end": 3.125
+      }
+    ],
+    "durationSec": 3.275
+  },
+  "C2": {
+    "words": [
+      {
+        "word": "Some",
+        "start": 0.054333,
+        "end": 0.448374
+      },
+      {
+        "word": "want",
+        "start": 0.461958,
+        "end": 0.720124
+      },
+      {
+        "word": "to",
+        "start": 0.733708,
+        "end": 0.842416
+      },
+      {
+        "word": "fly.",
+        "start": 0.855958,
+        "end": 1.345083
+      }
+    ],
+    "durationSec": 1.495083
+  },
+  "C3": {
+    "words": [
+      {
+        "word": "Some",
+        "start": 0.054333,
+        "end": 0.448374
+      },
+      {
+        "word": "want",
+        "start": 0.461958,
+        "end": 0.720124
+      },
+      {
+        "word": "to",
+        "start": 0.733708,
+        "end": 0.855999
+      },
+      {
+        "word": "heal.",
+        "start": 0.869583,
+        "end": 1.263624
+      }
+    ],
+    "durationSec": 1.413624
+  },
+  "C4": {
+    "words": [
+      {
+        "word": "Some",
+        "start": 0.054333,
+        "end": 0.489124
+      },
+      {
+        "word": "want",
+        "start": 0.502708,
+        "end": 0.801624
+      },
+      {
+        "word": "to",
+        "start": 0.815208,
+        "end": 0.923916
+      },
+      {
+        "word": "teach.",
+        "start": 0.9375,
+        "end": 1.440208
+      }
+    ],
+    "durationSec": 1.5902079999999998
+  },
+  "C5": {
+    "words": [
+      {
+        "word": "And",
+        "start": 0.054333,
+        "end": 0.271708
+      },
+      {
+        "word": "some,",
+        "start": 0.285333,
+        "end": 0.733708
+      },
+      {
+        "word": "just",
+        "start": 0.951083,
+        "end": 1.304333
+      },
+      {
+        "word": "want",
+        "start": 1.317916,
+        "end": 1.616832
+      },
+      {
+        "word": "to",
+        "start": 1.630416,
+        "end": 1.739124
+      },
+      {
+        "word": "create.",
+        "start": 1.752708,
+        "end": 2.309791
+      }
+    ],
+    "durationSec": 2.459791
+  },
+  "C6": {
+    "words": [
+      {
+        "word": "This",
+        "start": 0.054333,
+        "end": 0.339666
+      },
+      {
+        "word": "Children's",
+        "start": 0.35325,
+        "end": 0.951083
+      },
+      {
+        "word": "Day,",
+        "start": 0.964666,
+        "end": 1.345082
+      },
+      {
+        "word": "let",
+        "start": 1.60325,
+        "end": 1.834208
+      },
+      {
+        "word": "them",
+        "start": 1.847833,
+        "end": 2.078791
+      },
+      {
+        "word": "see",
+        "start": 2.092375,
+        "end": 2.364125
+      },
+      {
+        "word": "it.",
+        "start": 2.377708,
+        "end": 2.690208
+      }
+    ],
+    "durationSec": 2.840208
+  },
+  "C7": {
+    "words": [
+      {
+        "word": "Pickle.",
+        "start": 0.054333,
+        "end": 0.665749
+      },
+      {
+        "word": "Bring",
+        "start": 1.494583,
+        "end": 1.820666
+      },
+      {
+        "word": "their",
+        "start": 1.83425,
+        "end": 1.997291
+      },
+      {
+        "word": "dreams",
+        "start": 2.010875,
+        "end": 2.445666
+      },
+      {
+        "word": "to",
+        "start": 2.45925,
+        "end": 2.595125
+      },
+      {
+        "word": "life.",
+        "start": 2.608708,
+        "end": 3.057083
+      }
+    ],
+    "durationSec": 3.207083
+  }
+}

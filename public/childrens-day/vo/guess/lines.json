@@ -1,0 +1,232 @@
+{
+  "G1": {
+    "words": [
+      {
+        "word": "Can",
+        "start": 0.0462909,
+        "end": 0.2083319
+      },
+      {
+        "word": "you",
+        "start": 0.219916,
+        "end": 0.335666
+      },
+      {
+        "word": "guess",
+        "start": 0.347208,
+        "end": 0.636541
+      },
+      {
+        "word": "their",
+        "start": 0.648166,
+        "end": 0.798624
+      },
+      {
+        "word": "dream",
+        "start": 0.810166,
+        "end": 1.134249
+      },
+      {
+        "word": "job?",
+        "start": 1.145833,
+        "end": 1.527791
+      }
+    ],
+    "durationSec": 1.6777909999999998
+  },
+  "G2": {
+    "words": [
+      {
+        "word": "Hint:",
+        "start": 0.0462909,
+        "end": 0.4050819
+      },
+      {
+        "word": "loves",
+        "start": 0.578708,
+        "end": 0.925916
+      },
+      {
+        "word": "the",
+        "start": 0.9375,
+        "end": 1.030083
+      },
+      {
+        "word": "sky.",
+        "start": 1.041666,
+        "end": 1.481499
+      }
+    ],
+    "durationSec": 1.6314989999999998
+  },
+  "G3": {
+    "words": [
+      {
+        "word": "A",
+        "start": 0.0462909,
+        "end": 0.1041659
+      },
+      {
+        "word": "pilot!",
+        "start": 0.11575,
+        "end": 0.752333
+      }
+    ],
+    "durationSec": 0.902333
+  },
+  "G4": {
+    "words": [
+      {
+        "word": "Fixes",
+        "start": 0.0462909,
+        "end": 0.5787069
+      },
+      {
+        "word": "every",
+        "start": 0.590291,
+        "end": 0.891207
+      },
+      {
+        "word": "boo-boo.",
+        "start": 0.902791,
+        "end": 1.423624
+      }
+    ],
+    "durationSec": 1.573624
+  },
+  "G5": {
+    "words": [
+      {
+        "word": "A",
+        "start": 0.0462909,
+        "end": 0.1157489
+      },
+      {
+        "word": "doctor!",
+        "start": 0.127333,
+        "end": 0.810208
+      }
+    ],
+    "durationSec": 0.9602080000000001
+  },
+  "G6": {
+    "words": [
+      {
+        "word": "Draws",
+        "start": 0.0462909,
+        "end": 0.3587909
+      },
+      {
+        "word": "all",
+        "start": 0.370375,
+        "end": 0.544
+      },
+      {
+        "word": "day",
+        "start": 0.555541,
+        "end": 0.717582
+      },
+      {
+        "word": "long.",
+        "start": 0.729166,
+        "end": 1.180541
+      }
+    ],
+    "durationSec": 1.330541
+  },
+  "G7": {
+    "words": [
+      {
+        "word": "A",
+        "start": 0.0462909,
+        "end": 0.1041659
+      },
+      {
+        "word": "fashion",
+        "start": 0.11575,
+        "end": 0.613416
+      },
+      {
+        "word": "designer!",
+        "start": 0.625,
+        "end": 1.261583
+      }
+    ],
+    "durationSec": 1.4115829999999998
+  },
+  "G8": {
+    "words": [
+      {
+        "word": "What's",
+        "start": 0.0462909,
+        "end": 0.3703739
+      },
+      {
+        "word": "your",
+        "start": 0.381958,
+        "end": 0.486124
+      },
+      {
+        "word": "child's",
+        "start": 0.497666,
+        "end": 0.856457
+      },
+      {
+        "word": "dream?",
+        "start": 0.868041,
+        "end": 1.284707
+      },
+      {
+        "word": "Tell",
+        "start": 2.094916,
+        "end": 2.291666
+      },
+      {
+        "word": "us",
+        "start": 2.30325,
+        "end": 2.511583
+      },
+      {
+        "word": "below!",
+        "start": 2.523166,
+        "end": 2.962999
+      }
+    ],
+    "durationSec": 3.112999
+  },
+  "G9": {
+    "words": [
+      {
+        "word": "Then",
+        "start": 0.049,
+        "end": 0.367625
+      },
+      {
+        "word": "make",
+        "start": 0.379916,
+        "end": 0.637249
+      },
+      {
+        "word": "it",
+        "start": 0.6495,
+        "end": 0.808833
+      },
+      {
+        "word": "real,",
+        "start": 0.821083,
+        "end": 1.164208
+      },
+      {
+        "word": "on",
+        "start": 1.323541,
+        "end": 1.507374
+      },
+      {
+        "word": "Pickle.",
+        "start": 1.519625,
+        "end": 2.009833
+      }
+    ],
+    "durationSec": 2.159833
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "templateId": "childrens-day",
+  "templateName": "Children's Day Portrait",
+  "trendName": "Children's Day",
+  "styleKeywords": [
+    "children's day",
+    "kids portrait",
+    "playful",
+    "colourful",
+    "balloons",
+    "joyful"
+  ],
+  "category": "kids",
+  "hashtags": [
+    "childrensday",
+    "bachpan",
+    "kidsphotography",
+    "aiphoto",
+    "november14"
+  ],
+  "accentColor": "#FFB703",
+  "musicBpm": 120,
+  "voice": "en-IN-NeerjaNeural",
+  "voiceRate": "+10%",
+  "musicMood": "funny",
+  "soundEffects": false
+}

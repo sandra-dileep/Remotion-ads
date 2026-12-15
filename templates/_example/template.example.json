@@ -1,0 +1,10 @@
+{
+  "templateId": "example-template",
+  "templateName": "Example Template",
+  "trendName": "Example Trend",
+  "styleKeywords": ["keyword one", "keyword two"],
+  "category": "portrait",
+  "hashtags": ["example", "trending"],
+  "accentColor": "#7ac143",
+  "musicBpm": 120
+}

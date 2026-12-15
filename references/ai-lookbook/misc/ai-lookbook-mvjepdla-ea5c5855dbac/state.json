@@ -1,0 +1,49 @@
+{
+  "id": "ai-lookbook-mvjepdla-ea5c5855dbac",
+  "status": "error",
+  "createdAt": "2026-10-22T10:36:58.510Z",
+  "updatedAt": "2026-10-22T10:36:58.519Z",
+  "timeline": {
+    "triggered": "2026-10-22T10:36:58.510Z"
+  },
+  "template": {
+    "templateId": "ai-lookbook",
+    "templateName": "Viral Fashion Lookbook",
+    "trendName": "Fashion Lookbook",
+    "styleKeywords": [
+      "viral fashion",
+      "lookbook",
+      "suit",
+      "multiple poses",
+      "studio"
+    ],
+    "category": "fashion",
+    "hashtags": [
+      "fashionlookbook",
+      "aiphoto",
+      "ootd",
+      "viralfashion"
+    ],
+    "accentColor": "#FE151E",
+    "musicBpm": 120,
+    "musicMood": "upbeat",
+    "voice": "en-IN-NeerjaNeural",
+    "voiceRate": "+8%",
+    "recordingSegments": [
+      {
+        "startSec": 9,
+        "rate": 1,
+        "seconds": 1.2
+      },
+      {
+        "startSec": 11.3,
+        "rate": 1.1,
+        "seconds": 3.8
+      }
+    ]
+  },
+  "selectedHook": 0,
+  "consentIds": [],
+  "files": {},
+  "error": "mock script invalid: scene S4 voiceover over 9 words"
+}

@@ -1,0 +1,43 @@
+/** Children's Day ad: storyboard timing (seconds) and voiceover lines. */
+
+export const FPS = 30;
+export const BPM = 118;
+const BEAT = 60 / BPM;
+
+/** One career shot in the montage: 2.5 beats each. */
+export const CAREER_SEC = BEAT * 2.5;
+
+export const CAREERS = [
+  { src: "teacher.png", role: "Teacher", emoji: "📚", color: "#FB5607" },
+  { src: "pilot.png", role: "Pilot", emoji: "✈️", color: "#3A86FF" },
+  { src: "soldier.png", role: "Army Officer", emoji: "🇮🇳", color: "#2D6A4F" },
+  { src: "doctor.png", role: "Doctor", emoji: "🩺", color: "#06B6D4" },
+  { src: "coder.png", role: "Coder", emoji: "💻", color: "#8338EC" },
+  { src: "designer.png", role: "Designer", emoji: "🎨", color: "#FF006E" },
+  { src: "athlete.png", role: "Champion", emoji: "🏅", color: "#F59E0B" },
+] as const;
+
+const HOOK_END = 4.5;
+const MONTAGE_END = HOOK_END + CAREERS.length * CAREER_SEC;
+
+export const T = {
+  hook: { start: 0, end: HOOK_END },
+  montage: { start: HOOK_END, end: MONTAGE_END },
+  how: { start: MONTAGE_END, end: MONTAGE_END + 3.8 },
+  family: { start: MONTAGE_END + 3.8, end: MONTAGE_END + 6.2 },
+  salute: { start: MONTAGE_END + 6.2, end: MONTAGE_END + 9.0 },
+  end: { start: MONTAGE_END + 9.0, end: MONTAGE_END + 13.2 },
+};
+
+export const TOTAL_SEC = T.end.end;
+
+/** Voiceover lines and when each starts (a line that overruns pushes the next one later). */
+export const LINES = [
+  { id: "L1", at: 0.35, text: "Every child has a big dream." },
+  { id: "L2", at: HOOK_END + 0.2, text: "This Children's Day, show them who they could become." },
+  { id: "L3", at: HOOK_END + 5.25, text: "A coder, a designer, a champion." },
+  { id: "L4", at: T.how.start + 0.15, text: "Just pick a dream and add one photo." },
+  { id: "L5", at: T.family.start + 0.15, text: "Celebrate your little champion." },
+  { id: "L6", at: T.salute.start + 0.3, text: "Happy Children's Day!" },
+  { id: "L7", at: T.end.start + 0.5, text: "Try it now on Pickle." },
+] as const;

@@ -1,0 +1,12 @@
+{
+  "templateId": "christmas",
+  "templateName": "Christmas Portraits",
+  "trendName": "Christmas",
+  "styleKeywords": ["christmas", "portrait", "festive", "gift", "snow"],
+  "category": "special-days",
+  "hashtags": ["christmas", "merrychristmas", "aiphoto", "christmasportrait", "pickle"],
+  "accentColor": "#C8102E",
+  "musicBpm": 100,
+  "musicMood": "dreamy",
+  "voice": "en-IN-NeerjaNeural"
+}

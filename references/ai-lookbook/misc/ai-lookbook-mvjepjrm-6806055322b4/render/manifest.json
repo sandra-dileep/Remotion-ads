@@ -1,0 +1,350 @@
+{
+  "textBlocks": [
+    {
+      "scene": "S1",
+      "kind": "title",
+      "text": "One photo. Endless looks.",
+      "box": {
+        "x": 72,
+        "y": 262,
+        "w": 936,
+        "h": 268
+      },
+      "startSec": 0,
+      "endSec": 2.5
+    },
+    {
+      "scene": "S2",
+      "kind": "title",
+      "text": "Pick. Upload. Create.",
+      "box": {
+        "x": 72,
+        "y": 262,
+        "w": 936,
+        "h": 268
+      },
+      "startSec": 2.5,
+      "endSec": 7.5
+    },
+    {
+      "scene": "S3",
+      "kind": "title",
+      "text": "Viral Fashion Lookbook",
+      "box": {
+        "x": 72,
+        "y": 262,
+        "w": 936,
+        "h": 268
+      },
+      "startSec": 7.5,
+      "endSec": 11.5
+    },
+    {
+      "scene": "S4",
+      "kind": "title",
+      "text": "Now on Pickle.",
+      "box": {
+        "x": 72,
+        "y": 262,
+        "w": 936,
+        "h": 268
+      },
+      "startSec": 11.5,
+      "endSec": 15
+    },
+    {
+      "scene": "S5",
+      "kind": "cta",
+      "text": "Download Pickle",
+      "box": {
+        "x": 60,
+        "y": 1180,
+        "w": 960,
+        "h": 260
+      },
+      "startSec": 15,
+      "endSec": 20
+    },
+    {
+      "scene": "S1",
+      "kind": "caption",
+      "text": "One photo. Endless possibilities!",
+      "box": {
+        "x": 40,
+        "y": 1468,
+        "w": 1000,
+        "h": 100
+      },
+      "startSec": 0.1,
+      "endSec": 3.028
+    },
+    {
+      "scene": "S2",
+      "kind": "caption",
+      "text": "Pick your template, upload your photo, and let AI do the magic.",
+      "box": {
+        "x": 40,
+        "y": 1468,
+        "w": 1000,
+        "h": 100
+      },
+      "startSec": 3.128,
+      "endSec": 7.904
+    },
+    {
+      "scene": "S3",
+      "kind": "caption",
+      "text": "Stunning looks. Effortless style.",
+      "box": {
+        "x": 40,
+        "y": 1468,
+        "w": 1000,
+        "h": 100
+      },
+      "startSec": 8.004,
+      "endSec": 11.748
+    },
+    {
+      "scene": "S4",
+      "kind": "caption",
+      "text": "The viral Fashion Lookbook trend is now on Pickle!",
+      "box": {
+        "x": 40,
+        "y": 1468,
+        "w": 1000,
+        "h": 100
+      },
+      "startSec": 11.847999999999999,
+      "endSec": 15.136
+    }
+  ],
+  "voiceovers": [
+    {
+      "id": "S1",
+      "startSec": 0.1,
+      "endSec": 3.028,
+      "words": [
+        {
+          "word": "One",
+          "start": 0.15000000000000002,
+          "end": 0.408625
+        },
+        {
+          "word": "photo.",
+          "start": 0.41725,
+          "end": 0.762083
+        },
+        {
+          "word": "Endless",
+          "start": 1.3482910000000001,
+          "end": 1.7620820000000001
+        },
+        {
+          "word": "possibilities!",
+          "start": 1.7707080000000002,
+          "end": 2.408624
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "startSec": 3.128,
+      "endSec": 7.904,
+      "words": [
+        {
+          "word": "Pick",
+          "start": 3.178,
+          "end": 3.407375
+        },
+        {
+          "word": "your",
+          "start": 3.4188330000000002,
+          "end": 3.5679160000000003
+        },
+        {
+          "word": "template,",
+          "start": 3.579375,
+          "end": 4.141291
+        },
+        {
+          "word": "upload",
+          "start": 4.278916000000001,
+          "end": 4.737624
+        },
+        {
+          "word": "your",
+          "start": 4.749083000000001,
+          "end": 4.898166
+        },
+        {
+          "word": "photo,",
+          "start": 4.909666,
+          "end": 5.414249
+        },
+        {
+          "word": "and",
+          "start": 5.5174579999999995,
+          "end": 5.758291
+        },
+        {
+          "word": "let",
+          "start": 5.76975,
+          "end": 6.022041
+        },
+        {
+          "word": "AI",
+          "start": 6.0335,
+          "end": 6.343125000000001
+        },
+        {
+          "word": "do",
+          "start": 6.354625,
+          "end": 6.49225
+        },
+        {
+          "word": "the",
+          "start": 6.503708,
+          "end": 6.595458000000001
+        },
+        {
+          "word": "magic.",
+          "start": 6.606916,
+          "end": 7.088582000000001
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "startSec": 8.004,
+      "endSec": 11.748,
+      "words": [
+        {
+          "word": "Stunning",
+          "start": 8.054,
+          "end": 8.586416
+        },
+        {
+          "word": "looks.",
+          "start": 8.597999999999999,
+          "end": 9.003083
+        },
+        {
+          "word": "Effortless",
+          "start": 9.801665999999999,
+          "end": 10.461374
+        },
+        {
+          "word": "style.",
+          "start": 10.472999999999999,
+          "end": 10.947541
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "startSec": 11.847999999999999,
+      "endSec": 15.136,
+      "words": [
+        {
+          "word": "The",
+          "start": 11.898,
+          "end": 12.064665999999999
+        },
+        {
+          "word": "viral",
+          "start": 12.075083,
+          "end": 12.377165999999999
+        },
+        {
+          "word": "Fashion",
+          "start": 12.387583,
+          "end": 12.783415999999999
+        },
+        {
+          "word": "Lookbook",
+          "start": 12.793833,
+          "end": 13.147998999999999
+        },
+        {
+          "word": "trend",
+          "start": 13.158415999999999,
+          "end": 13.481331999999998
+        },
+        {
+          "word": "is",
+          "start": 13.49175,
+          "end": 13.627165999999999
+        },
+        {
+          "word": "now",
+          "start": 13.637583,
+          "end": 13.877165999999999
+        },
+        {
+          "word": "on",
+          "start": 13.887583,
+          "end": 14.043833
+        },
+        {
+          "word": "Pickle!",
+          "start": 14.05425,
+          "end": 14.408415999999999
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "startSec": 16.7,
+      "endSec": 20.756,
+      "words": [
+        {
+          "word": "Your",
+          "start": 16.75,
+          "end": 16.956916
+        },
+        {
+          "word": "photo.",
+          "start": 16.9655,
+          "end": 17.344791
+        },
+        {
+          "word": "Your",
+          "start": 17.931041,
+          "end": 18.146541
+        },
+        {
+          "word": "style.",
+          "start": 18.155165999999998,
+          "end": 18.525873999999998
+        },
+        {
+          "word": "Try",
+          "start": 19.120708,
+          "end": 19.379333
+        },
+        {
+          "word": "it",
+          "start": 19.387916,
+          "end": 19.499999
+        },
+        {
+          "word": "now",
+          "start": 19.508625,
+          "end": 19.698290999999998
+        },
+        {
+          "word": "on",
+          "start": 19.706916,
+          "end": 19.836206999999998
+        },
+        {
+          "word": "Pickle!",
+          "start": 19.844833,
+          "end": 20.163791
+        }
+      ]
+    }
+  ],
+  "musicTrackId": "TRACK-UPBEAT",
+  "bpm": 118
+}
